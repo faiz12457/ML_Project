@@ -1,0 +1,1001 @@
+brand,model,year,price,transmission,mileage,fuelType,tax,mpg,engineSize,source_file,source_row
+Ford,Kuga,2016,14995,Manual,24000,Diesel,125,60.1,2.0,ford.csv,13776
+Toyota,Prius,2016,17650,Automatic,48297,Hybrid,0,85.6,1.8,toyota.csv,6297
+Toyota,Corolla,2019,19290,Manual,10011,Petrol,150,39.2,1.2,toyota.csv,223
+Toyota,Auris,2016,13850,Automatic,35041,Hybrid,0,78.5,1.8,toyota.csv,3176
+Ford,Fiesta,2015,7695,Manual,25128,Petrol,125,54.3,1.2,ford.csv,3431
+Toyota,RAV4,2017,16200,Manual,31696,Diesel,145,60.1,2.0,toyota.csv,704
+Toyota,C-HR,2017,21975,Automatic,23552,Hybrid,0,74.3,1.8,toyota.csv,6002
+Ford,Focus,2018,13497,Manual,17804,Petrol,145,57.7,1.0,ford.csv,3871
+Skoda,Kodiaq,2019,29495,Automatic,5563,Diesel,145,37.2,2.0,skoda.csv,4519
+Audi,A3,2017,16900,Semi-Auto,24153,Diesel,30,62.8,2.0,audi.csv,5420
+Skoda,Octavia,2018,11998,Manual,18573,Diesel,145,68.9,1.6,skoda.csv,2447
+Audi,A6,2016,24990,Automatic,32000,Diesel,165,50.4,3.0,audi.csv,9353
+Toyota,Yaris,2017,12495,Automatic,22269,Hybrid,140,76.3,1.5,toyota.csv,1047
+Skoda,Karoq,2018,20290,Manual,15029,Petrol,145,51.4,1.5,skoda.csv,5852
+Skoda,Superb,2016,11998,Semi-Auto,59585,Diesel,30,62.8,2.0,skoda.csv,230
+Skoda,Karoq,2019,19995,Manual,9188,Diesel,150,49.6,2.0,skoda.csv,2954
+BMW,5 Series,2017,21582,Automatic,34179,Diesel,150,65.7,2.0,bmw.csv,9701
+Skoda,Fabia,2019,12960,Manual,6746,Petrol,145,61.4,1.0,skoda.csv,1445
+Toyota,GT86,2017,17000,Manual,14345,Petrol,150,36.2,2.0,toyota.csv,25
+BMW,3 Series,2017,19645,Semi-Auto,27900,Diesel,150,64.2,2.0,bmw.csv,1764
+Ford,Fiesta,2016,9500,Manual,35270,Petrol,20,62.8,1.0,ford.csv,9851
+Audi,Q7,2016,29985,Automatic,38654,Diesel,200,47.9,3.0,audi.csv,329
+BMW,3 Series,2016,15510,Semi-Auto,40417,Diesel,125,60.1,2.0,bmw.csv,1607
+Ford,Fiesta,2018,11899,Manual,13950,Petrol,150,65.7,1.0,ford.csv,10118
+BMW,3 Series,2018,21875,Semi-Auto,15769,Petrol,145,48.7,2.0,bmw.csv,7173
+BMW,2 Series,2015,12449,Manual,23195,Diesel,20,74.3,1.5,bmw.csv,8423
+Audi,A3,2016,17990,Semi-Auto,48200,Petrol,30,56.5,1.4,audi.csv,4154
+Skoda,Kodiaq,2019,24999,Manual,3748,Diesel,145,52.3,2.0,skoda.csv,2335
+Skoda,Fabia,2016,8100,Manual,34860,Petrol,20,60.1,1.2,skoda.csv,5187
+Skoda,Kodiaq,2017,17000,Automatic,68926,Diesel,145,49.6,2.0,skoda.csv,6030
+BMW,1 Series,2016,12995,Manual,18824,Diesel,20,70.6,2.0,bmw.csv,1154
+Audi,A4,2013,12990,Manual,42185,Diesel,145,55.4,2.0,audi.csv,447
+Toyota,Aygo,2016,7291,Semi-Auto,31096,Petrol,0,67.0,1.0,toyota.csv,3948
+Ford,Fiesta,2015,9800,Manual,18136,Diesel,0,88.3,1.5,ford.csv,9847
+BMW,3 Series,2016,16899,Automatic,45587,Diesel,145,53.3,3.0,bmw.csv,9686
+Audi,Q3,2020,36995,Semi-Auto,2000,Diesel,150,45.6,2.0,audi.csv,2164
+Toyota,C-HR,2019,21491,Manual,2075,Petrol,145,41.5,1.2,toyota.csv,6032
+Ford,Fiesta,2018,14250,Manual,4706,Petrol,145,65.7,1.0,ford.csv,2289
+Skoda,Kodiaq,2020,29890,Automatic,2500,Diesel,145,39.2,2.0,skoda.csv,2519
+Audi,A4,2018,24490,Semi-Auto,23517,Diesel,145,56.5,2.0,audi.csv,7215
+BMW,1 Series,2019,22000,Manual,2574,Petrol,145,44.1,1.5,bmw.csv,491
+Audi,A4,2016,15395,Semi-Auto,45619,Diesel,20,67.3,2.0,audi.csv,948
+BMW,3 Series,2020,22990,Manual,101,Diesel,145,58.9,2.0,bmw.csv,3319
+Skoda,Citigo,2014,5495,Manual,20000,Petrol,20,62.8,1.0,skoda.csv,1373
+BMW,1 Series,2018,14600,Automatic,6522,Petrol,145,37.2,1.5,bmw.csv,41
+BMW,1 Series,2019,20750,Manual,6860,Petrol,150,44.1,1.5,bmw.csv,5767
+Skoda,Octavia,2017,12250,Manual,30452,Diesel,150,65.7,2.0,skoda.csv,3490
+Toyota,Avensis,2017,11695,Manual,36245,Diesel,145,67.3,1.6,toyota.csv,6340
+Ford,Kuga,2018,16995,Automatic,7189,Diesel,145,58.9,1.5,ford.csv,61
+Skoda,Yeti Outdoor,2015,10995,Manual,38805,Diesel,30,62.8,2.0,skoda.csv,1351
+Ford,Kuga,2017,12200,Automatic,44325,Petrol,150,38.2,1.5,ford.csv,15085
+Skoda,Superb,2018,22964,Manual,6817,Diesel,145,64.2,2.0,skoda.csv,1095
+BMW,3 Series,2017,20400,Semi-Auto,28250,Diesel,145,51.4,3.0,bmw.csv,4666
+Ford,Galaxy,2016,22000,Semi-Auto,10637,Diesel,145,52.3,2.0,ford.csv,2735
+Audi,Q2,2019,21162,Manual,5426,Diesel,145,49.6,1.6,audi.csv,3174
+Audi,A4,2016,20950,Semi-Auto,27800,Diesel,125,58.9,3.0,audi.csv,5581
+Toyota,Auris,2015,13490,Automatic,46752,Hybrid,0,70.6,1.8,toyota.csv,3064
+Audi,A4,2015,20999,Automatic,24204,Petrol,260,35.8,3.0,audi.csv,8394
+BMW,3 Series,2013,10688,Automatic,43771,Diesel,30,62.8,2.0,bmw.csv,8103
+Skoda,Superb,2019,22688,Semi-Auto,4244,Diesel,145,47.9,1.6,skoda.csv,821
+BMW,1 Series,2019,23000,Manual,5121,Petrol,145,44.1,1.5,bmw.csv,8462
+Audi,A3,2019,26950,Semi-Auto,5000,Petrol,145,39.2,2.0,audi.csv,7037
+Ford,Kuga,2018,12999,Automatic,34947,Diesel,145,58.9,1.5,ford.csv,16784
+BMW,1 Series,2018,14390,Manual,12063,Diesel,150,50.4,2.0,bmw.csv,1599
+Toyota,Verso,2017,11990,Manual,41630,Diesel,30,62.8,1.6,toyota.csv,6469
+Toyota,Avensis,2017,13295,Automatic,14824,Petrol,145,46.3,1.8,toyota.csv,6368
+Toyota,Aygo,2019,8800,Manual,6878,Petrol,145,57.7,1.0,toyota.csv,4445
+Skoda,Fabia,2018,11495,Manual,11200,Petrol,150,64.2,1.0,skoda.csv,3917
+Audi,A1,2016,10600,Manual,15567,Diesel,0,76.3,1.6,audi.csv,98
+Ford,Fiesta,2014,7090,Manual,28877,Petrol,0,65.7,1.0,ford.csv,4266
+Audi,Q7,2020,59500,Automatic,4000,Diesel,145,33.2,3.0,audi.csv,10488
+Ford,Fiesta,2018,11995,Manual,27143,Petrol,145,65.7,1.0,ford.csv,7990
+Ford,EcoSport,2017,12200,Manual,18868,Petrol,125,52.3,1.0,ford.csv,9529
+Toyota,Aygo,2018,7291,Manual,21232,Petrol,145,68.9,1.0,toyota.csv,4327
+BMW,3 Series,2014,12800,Manual,51477,Diesel,125,57.6,2.0,bmw.csv,7526
+BMW,3 Series,2017,14498,Semi-Auto,38328,Petrol,150,51.4,2.0,bmw.csv,716
+Toyota,Aygo,2017,6980,Manual,6545,Petrol,145,69.0,1.0,toyota.csv,3987
+Audi,A3,2019,32990,Semi-Auto,3942,Petrol,145,34.9,2.0,audi.csv,7265
+Ford,EcoSport,2018,15490,Automatic,8817,Petrol,145,45.6,1.0,ford.csv,16121
+BMW,X2,2020,34360,Semi-Auto,835,Petrol,145,38.7,2.0,bmw.csv,4378
+Toyota,GT86,2014,12998,Manual,25499,Petrol,260,36.2,2.0,toyota.csv,19
+Audi,Q3,2018,24850,Semi-Auto,15392,Petrol,145,40.4,2.0,audi.csv,5208
+BMW,6 Series,2016,17490,Automatic,62156,Diesel,200,49.6,3.0,bmw.csv,8231
+Audi,A4,2016,14750,Semi-Auto,55068,Diesel,30,65.7,2.0,audi.csv,4144
+BMW,4 Series,2017,19998,Semi-Auto,13273,Diesel,145,65.7,2.0,bmw.csv,673
+Ford,Fiesta,2018,9791,Manual,8600,Petrol,145,64.2,1.1,ford.csv,1453
+Skoda,Fabia,2018,12000,Manual,10370,Petrol,150,60.1,1.0,skoda.csv,1367
+Toyota,Yaris,2013,7495,Automatic,70000,Hybrid,0,76.3,1.5,toyota.csv,1650
+Toyota,Yaris,2016,8993,Manual,11433,Petrol,30,58.0,1.3,toyota.csv,1776
+BMW,3 Series,2013,12822,Manual,9276,Petrol,160,44.8,2.0,bmw.csv,4816
+BMW,2 Series,2019,21995,Semi-Auto,8640,Petrol,145,50.4,2.0,bmw.csv,6520
+Ford,S-MAX,2017,18999,Manual,42500,Diesel,125,51.4,2.0,ford.csv,482
+Ford,Focus,2014,7160,Manual,40736,Diesel,20,67.3,1.6,ford.csv,1612
+BMW,3 Series,2016,19250,Semi-Auto,37679,Diesel,150,53.3,3.0,bmw.csv,1900
+Toyota,Aygo,2017,8378,Automatic,14041,Other,145,67.0,1.0,toyota.csv,5545
+Ford,Fiesta,2015,8000,Manual,33011,Petrol,125,54.3,1.2,ford.csv,15548
+Toyota,Aygo,2015,5912,Manual,42081,Petrol,0,69.0,1.0,toyota.csv,5151
+Audi,Q3,2019,38990,Semi-Auto,1335,Petrol,145,32.1,2.0,audi.csv,5125
+Audi,A1,2016,18120,Manual,7433,Petrol,200,40.4,2.0,audi.csv,2853
+Skoda,Yeti Outdoor,2015,11995,Manual,26000,Diesel,145,55.4,2.0,skoda.csv,1634
+Toyota,Aygo,2018,7895,Manual,11932,Petrol,145,68.9,1.0,toyota.csv,4145
+BMW,3 Series,2015,14531,Semi-Auto,41330,Diesel,125,61.4,2.0,bmw.csv,2469
+Skoda,Citigo,2017,6790,Manual,18637,Petrol,20,64.2,1.0,skoda.csv,3506
+BMW,3 Series,2015,9500,Automatic,85314,Diesel,20,70.6,2.0,bmw.csv,10651
+Toyota,Yaris,2019,16795,Manual,845,Petrol,145,47.9,1.5,toyota.csv,2823
+Toyota,Aygo,2017,8890,Semi-Auto,22384,Petrol,0,67.3,1.0,toyota.csv,4579
+Ford,Fiesta,2019,13140,Manual,3087,Petrol,145,48.7,1.1,ford.csv,4507
+Skoda,Fabia,2018,10895,Semi-Auto,11103,Petrol,145,61.4,1.0,skoda.csv,893
+Audi,Q5,2015,18295,Semi-Auto,42793,Diesel,205,47.1,2.0,audi.csv,257
+Skoda,Octavia,2013,13799,Manual,31693,Diesel,30,62.8,2.0,skoda.csv,5143
+Ford,Kuga,2017,13900,Manual,39237,Diesel,125,60.1,2.0,ford.csv,9198
+Skoda,Superb,2018,18441,Automatic,16445,Petrol,150,53.3,1.4,skoda.csv,5473
+Skoda,Karoq,2019,27123,Automatic,4910,Diesel,145,42.8,2.0,skoda.csv,256
+Skoda,Fabia,2017,11490,Semi-Auto,31270,Petrol,145,60.1,1.2,skoda.csv,2911
+Audi,A5,2018,29990,Semi-Auto,7479,Petrol,145,36.7,3.0,audi.csv,2817
+Ford,Fiesta,2018,11499,Manual,16356,Petrol,145,56.5,1.0,ford.csv,10846
+Audi,Q3,2017,16500,Manual,21369,Petrol,125,51.4,1.4,audi.csv,33
+Skoda,Octavia,2019,17295,Automatic,3277,Diesel,145,72.4,1.6,skoda.csv,5835
+Ford,Fiesta,2016,9495,Manual,27000,Petrol,0,65.7,1.0,ford.csv,16106
+BMW,X1,2016,15991,Manual,39917,Diesel,125,58.9,2.0,bmw.csv,5222
+Skoda,Yeti,2016,8707,Manual,47219,Petrol,125,51.4,1.2,skoda.csv,2591
+Ford,Focus,2014,7830,Manual,28598,Petrol,30,56.5,1.0,ford.csv,6235
+Toyota,Aygo,2016,8495,Manual,27151,Petrol,0,69.0,1.0,toyota.csv,5099
+BMW,3 Series,2016,16990,Semi-Auto,44563,Diesel,125,60.1,2.0,bmw.csv,1539
+BMW,5 Series,2015,15990,Semi-Auto,17324,Diesel,30,62.8,2.0,bmw.csv,4362
+Ford,Focus,2018,12490,Manual,11320,Petrol,150,60.1,1.0,ford.csv,5990
+Ford,Fiesta,2016,9000,Manual,22740,Petrol,0,65.7,1.0,ford.csv,2957
+Ford,Ka+,2017,6521,Manual,42981,Petrol,30,57.7,1.2,ford.csv,3371
+Skoda,Fabia,2019,12650,Manual,6440,Petrol,145,50.4,1.0,skoda.csv,550
+Skoda,Kodiaq,2019,28988,Automatic,3347,Diesel,150,39.2,2.0,skoda.csv,2126
+Ford,Focus,2018,13690,Manual,16286,Diesel,150,80.7,1.5,ford.csv,5641
+Skoda,Octavia,2016,10000,Manual,72000,Diesel,20,68.9,2.0,skoda.csv,5450
+BMW,1 Series,2015,13800,Automatic,39141,Diesel,30,65.7,2.0,bmw.csv,8734
+Skoda,Yeti,2017,14499,Semi-Auto,11000,Petrol,125,51.4,1.2,skoda.csv,6167
+Ford,Mondeo,2016,10698,Manual,64351,Diesel,30,62.8,2.0,ford.csv,867
+Audi,A1,2013,8399,Manual,23954,Petrol,125,53.3,1.4,audi.csv,6654
+Audi,Q3,2018,19990,Manual,22465,Diesel,150,56.5,2.0,audi.csv,1630
+BMW,3 Series,2019,32995,Manual,612,Diesel,145,54.3,2.0,bmw.csv,803
+Audi,Q2,2018,20990,Semi-Auto,13264,Petrol,145,54.3,1.4,audi.csv,5123
+Audi,A4,2016,16490,Automatic,56919,Diesel,20,70.6,2.0,audi.csv,9288
+Audi,A3,2019,32450,Semi-Auto,5000,Petrol,145,34.5,2.0,audi.csv,7063
+BMW,3 Series,2020,35495,Semi-Auto,1501,Diesel,145,47.1,3.0,bmw.csv,4519
+Toyota,Aygo,2016,6990,Manual,29906,Petrol,0,69.0,1.0,toyota.csv,5006
+BMW,1 Series,2013,10391,Manual,31144,Petrol,150,50.4,1.6,bmw.csv,3584
+Skoda,Superb,2019,28441,Automatic,100,Diesel,145,47.1,2.0,skoda.csv,2561
+Skoda,Fabia,2016,9795,Semi-Auto,34008,Petrol,20,60.1,1.2,skoda.csv,4261
+Skoda,Fabia,2016,5700,Manual,22078,Petrol,20,60.1,1.0,skoda.csv,690
+BMW,1 Series,2016,11990,Manual,33779,Diesel,20,68.9,2.0,bmw.csv,6204
+Skoda,Fabia,2019,11499,Manual,9607,Petrol,145,61.4,1.0,skoda.csv,4878
+BMW,Z4,2014,13200,Manual,37957,Petrol,200,41.5,2.0,bmw.csv,10002
+Toyota,Aygo,2020,10295,Manual,1310,Petrol,150,57.7,1.0,toyota.csv,3842
+Audi,A6,2015,17996,Semi-Auto,48175,Diesel,125,57.6,3.0,audi.csv,1170
+Skoda,Octavia,2017,12999,Manual,29025,Petrol,145,53.3,1.4,skoda.csv,5166
+Ford,Fiesta,2017,9157,Manual,14330,Petrol,0,65.7,1.0,ford.csv,911
+Skoda,Fabia,2019,13940,Manual,3500,Petrol,145,50.4,1.0,skoda.csv,5943
+Ford,Fiesta,2016,9946,Manual,14284,Petrol,20,62.8,1.0,ford.csv,8305
+BMW,2 Series,2015,16342,Semi-Auto,31383,Petrol,160,47.1,2.0,bmw.csv,1787
+Toyota,Yaris,2015,8225,Automatic,76517,Hybrid,0,78.0,1.5,toyota.csv,1539
+Audi,A5,2019,31000,Automatic,4500,Diesel,145,50.4,2.0,audi.csv,3343
+Skoda,Octavia,2017,10000,Manual,36891,Diesel,0,74.3,1.6,skoda.csv,5770
+Ford,Fiesta,2018,9271,Manual,25884,Petrol,145,60.1,1.0,ford.csv,5548
+Toyota,Yaris,2020,12995,Manual,976,Petrol,145,47.9,1.5,toyota.csv,857
+Toyota,Aygo,2018,7995,Manual,10201,Petrol,145,56.5,1.0,toyota.csv,4772
+Toyota,Yaris,2016,8950,Manual,9000,Petrol,30,58.0,1.3,toyota.csv,2717
+Skoda,Yeti Outdoor,2017,15495,Semi-Auto,18897,Petrol,125,51.4,1.2,skoda.csv,4337
+Toyota,C-HR,2017,21995,Automatic,8883,Hybrid,135,74.3,1.8,toyota.csv,5980
+BMW,3 Series,2018,16999,Manual,7000,Diesel,145,67.3,2.0,bmw.csv,5833
+Toyota,Aygo,2016,6478,Manual,30204,Petrol,0,69.0,1.0,toyota.csv,5325
+BMW,X1,2017,14600,Manual,40831,Diesel,145,68.9,2.0,bmw.csv,6604
+BMW,X6,2019,58988,Automatic,5000,Petrol,145,26.4,3.0,bmw.csv,9132
+BMW,4 Series,2019,26990,Semi-Auto,8722,Diesel,145,53.3,3.0,bmw.csv,2879
+Ford,Grand C-MAX,2015,9998,Manual,25969,Diesel,30,64.2,1.5,ford.csv,4142
+Audi,A5,2016,21490,Automatic,40001,Diesel,160,50.4,2.0,audi.csv,9135
+Skoda,Octavia,2016,8499,Manual,50498,Diesel,0,74.3,1.6,skoda.csv,2118
+Ford,Kuga,2017,13711,Manual,21827,Diesel,125,60.1,2.0,ford.csv,10406
+BMW,1 Series,2019,20760,Automatic,123,Petrol,145,48.7,2.0,bmw.csv,1512
+BMW,M3,2018,43990,Semi-Auto,12879,Petrol,150,34.0,3.0,bmw.csv,4914
+BMW,1 Series,2017,22150,Semi-Auto,16798,Petrol,200,39.8,3.0,bmw.csv,1227
+Skoda,Kodiaq,2017,24000,Automatic,24865,Petrol,145,38.2,2.0,skoda.csv,1831
+Toyota,Auris,2014,6498,Manual,75130,Diesel,0,74.3,1.4,toyota.csv,2975
+Ford,Galaxy,2016,13998,Manual,77495,Diesel,125,56.5,2.0,ford.csv,2700
+Toyota,GT86,2019,27060,Automatic,3348,Petrol,145,32.8,2.0,toyota.csv,33
+BMW,5 Series,2010,5970,Automatic,116882,Diesel,150,54.3,2.0,bmw.csv,8229
+Ford,Focus,2019,18398,Automatic,5949,Diesel,145,74.3,1.5,ford.csv,3542
+Skoda,Kodiaq,2020,36900,Automatic,3000,Diesel,150,38.7,2.0,skoda.csv,4809
+Audi,Q5,2017,25495,Semi-Auto,33916,Petrol,150,40.9,2.0,audi.csv,6271
+BMW,X4,2018,43990,Semi-Auto,12,Diesel,145,42.8,2.0,bmw.csv,3000
+BMW,1 Series,2016,11988,Manual,20698,Diesel,0,78.5,1.5,bmw.csv,9172
+Skoda,Fabia,2017,8295,Manual,26600,Petrol,145,64.2,1.0,skoda.csv,3563
+Toyota,Yaris,2017,8995,Manual,19600,Petrol,145,58.9,1.5,toyota.csv,1099
+Skoda,Citigo,2017,6499,Manual,20091,Petrol,20,64.2,1.0,skoda.csv,4836
+Skoda,Fabia,2017,11995,Automatic,14750,Petrol,145,61.4,1.0,skoda.csv,3140
+Toyota,Aygo,2019,9995,Manual,10261,Petrol,145,57.7,1.0,toyota.csv,4963
+Audi,RS5,2019,59995,Semi-Auto,5089,Petrol,145,30.1,2.9,audi.csv,526
+BMW,4 Series,2017,20945,Semi-Auto,34764,Diesel,145,52.3,3.0,bmw.csv,4297
+Ford,Fiesta,2018,7899,Manual,27784,Petrol,145,64.2,1.1,ford.csv,16522
+BMW,X2,2019,23250,Automatic,8579,Petrol,145,42.2,1.5,bmw.csv,9788
+BMW,2 Series,2016,19995,Semi-Auto,15422,Petrol,205,43.5,2.0,bmw.csv,6434
+Toyota,Auris,2014,12695,Automatic,11395,Hybrid,0,76.4,1.8,toyota.csv,3138
+Audi,A1,2016,12000,Manual,45998,Petrol,30,55.4,1.4,audi.csv,4556
+Audi,A6,2017,20500,Semi-Auto,49626,Diesel,150,61.4,2.0,audi.csv,6715
+Ford,C-MAX,2017,10898,Manual,12626,Petrol,30,55.4,1.0,ford.csv,293
+Toyota,Aygo,2013,4995,Manual,41450,Petrol,0,65.7,1.0,toyota.csv,5596
+Ford,Fiesta,2016,10700,Automatic,7117,Petrol,0,57.7,1.0,ford.csv,11597
+Skoda,Rapid,2017,10800,Manual,22199,Petrol,30,57.7,1.2,skoda.csv,4633
+Ford,Fiesta,2017,8991,Manual,15009,Petrol,145,54.3,1.2,ford.csv,12428
+Audi,RS3,2019,39000,Automatic,10250,Petrol,145,30.1,2.5,audi.csv,4139
+Skoda,Kodiaq,2019,27991,Automatic,1538,Petrol,145,36.7,1.5,skoda.csv,2055
+Ford,Focus,2018,11900,Manual,17881,Petrol,145,60.1,1.0,ford.csv,6766
+Skoda,Scala,2020,18600,Automatic,3059,Petrol,150,47.1,1.0,skoda.csv,5881
+Audi,A5,2015,15950,Automatic,30554,Diesel,160,52.3,2.0,audi.csv,8568
+Audi,A7,2015,21990,Manual,47000,Diesel,160,52.3,3.0,audi.csv,7934
+Skoda,Fabia,2017,7692,Manual,40000,Petrol,145,64.2,1.0,skoda.csv,3058
+Skoda,Fabia,2020,13750,Manual,710,Petrol,145,52.3,1.0,skoda.csv,3771
+Toyota,Yaris,2004,2495,Automatic,100000,Petrol,160,44.8,1.3,toyota.csv,2879
+BMW,5 Series,2019,34980,Semi-Auto,9430,Diesel,150,53.3,3.0,bmw.csv,3776
+Toyota,Yaris,2018,11991,Automatic,13472,Petrol,145,60.1,1.5,toyota.csv,2797
+BMW,3 Series,2019,28450,Semi-Auto,9809,Petrol,145,43.5,2.0,bmw.csv,2597
+Skoda,Kodiaq,2019,26140,Automatic,4920,Diesel,150,44.8,2.0,skoda.csv,82
+Toyota,Aygo,2018,9455,Manual,8799,Petrol,145,56.5,1.0,toyota.csv,4807
+BMW,4 Series,2019,34590,Automatic,999,Petrol,145,45.6,2.0,bmw.csv,5524
+Toyota,Yaris,2018,9990,Manual,14615,Petrol,150,58.9,1.5,toyota.csv,1323
+Skoda,Octavia,2019,19985,Semi-Auto,9801,Petrol,145,46.3,2.0,skoda.csv,2945
+Audi,Q3,2016,19298,Manual,10146,Diesel,145,52.3,2.0,audi.csv,2848
+Skoda,Fabia,2016,8999,Manual,22200,Petrol,20,58.9,1.2,skoda.csv,5067
+Audi,A4,2016,10695,Manual,97150,Diesel,20,72.4,2.0,audi.csv,9283
+Ford,Focus,2019,17000,Automatic,4500,Petrol,150,50.4,1.0,ford.csv,11950
+BMW,4 Series,2018,18797,Manual,9788,Diesel,145,62.8,2.0,bmw.csv,3211
+Skoda,Citigo,2017,9495,Automatic,8212,Petrol,145,64.2,1.0,skoda.csv,3950
+Ford,Ka+,2018,8000,Manual,13365,Petrol,145,57.7,1.2,ford.csv,13414
+BMW,5 Series,2019,36500,Semi-Auto,4971,Diesel,145,55.4,2.0,bmw.csv,891
+Skoda,Octavia,2019,18738,Automatic,3461,Petrol,145,45.6,1.5,skoda.csv,265
+Ford,Kuga,2014,8998,Manual,71854,Diesel,145,53.3,2.0,ford.csv,646
+Ford,Fiesta,2018,10698,Manual,7541,Petrol,145,55.4,1.1,ford.csv,755
+Audi,Q3,2020,32444,Semi-Auto,4432,Petrol,145,31.4,2.0,audi.csv,1126
+Audi,A3,2014,7490,Manual,44000,Diesel,0,74.3,1.6,audi.csv,7971
+BMW,3 Series,2019,24990,Manual,4850,Diesel,145,64.2,2.0,bmw.csv,2216
+Skoda,Superb,2019,26000,Automatic,12246,Petrol,150,30.1,2.0,skoda.csv,5909
+Audi,A1,2015,11750,Manual,30826,Petrol,30,55.4,1.4,audi.csv,2201
+BMW,X3,2020,42995,Semi-Auto,1501,Petrol,145,34.5,3.0,bmw.csv,4972
+Audi,A1,2020,22250,Semi-Auto,4500,Petrol,145,44.1,1.0,audi.csv,3765
+BMW,2 Series,2014,11000,Manual,37148,Diesel,30,62.8,2.0,bmw.csv,8873
+Ford,Fiesta,2016,7495,Manual,28290,Petrol,125,54.3,1.2,ford.csv,2318
+Toyota,Prius,2017,17800,Automatic,33710,Hybrid,135,94.1,1.8,toyota.csv,6250
+BMW,5 Series,2019,26490,Semi-Auto,10656,Diesel,150,65.7,2.0,bmw.csv,2605
+Audi,Q2,2017,17991,Manual,16202,Petrol,150,52.3,1.4,audi.csv,1072
+Ford,Focus,2018,16200,Manual,19611,Diesel,145,67.3,2.0,ford.csv,8230
+Audi,RS3,2018,36996,Semi-Auto,15400,Petrol,150,34.0,2.5,audi.csv,4145
+Audi,Q7,2019,49990,Semi-Auto,28,Diesel,145,33.6,3.0,audi.csv,540
+BMW,1 Series,2018,15785,Semi-Auto,7229,Petrol,145,58.9,1.5,bmw.csv,7260
+Audi,A1,2017,14995,Manual,15000,Petrol,30,56.5,1.4,audi.csv,2186
+Skoda,Octavia,2019,14000,Manual,7362,Petrol,145,55.4,1.5,skoda.csv,4345
+Toyota,Aygo,2019,10000,Manual,1000,Petrol,145,57.7,1.0,toyota.csv,3903
+Skoda,Octavia,2017,14490,Semi-Auto,49589,Diesel,125,60.1,2.0,skoda.csv,4870
+BMW,X5,2019,47980,Semi-Auto,11813,Diesel,145,37.7,3.0,bmw.csv,3753
+BMW,4 Series,2019,25850,Semi-Auto,2146,Diesel,145,65.7,2.0,bmw.csv,2573
+Ford,Fiesta,2015,8498,Manual,10801,Petrol,125,54.3,1.2,ford.csv,632
+Skoda,Kodiaq,2017,19950,Automatic,16241,Petrol,150,44.8,1.4,skoda.csv,81
+Skoda,Kamiq,2019,19950,Manual,2500,Petrol,145,47.9,1.0,skoda.csv,3841
+Audi,A3,2017,15950,Manual,23581,Petrol,145,50.4,2.0,audi.csv,6564
+Toyota,Aygo,2018,8498,Semi-Auto,41626,Petrol,150,67.3,1.0,toyota.csv,3707
+Ford,Fiesta,2020,16300,Manual,765,Petrol,145,56.5,1.0,ford.csv,12703
+Audi,Q7,2020,56900,Semi-Auto,1500,Diesel,145,33.2,3.0,audi.csv,6292
+BMW,3 Series,2016,16998,Semi-Auto,43695,Hybrid,0,134.5,2.0,bmw.csv,254
+BMW,5 Series,2019,30980,Semi-Auto,2420,Hybrid,135,156.9,2.0,bmw.csv,3148
+Skoda,Citigo,2018,7990,Manual,11375,Petrol,145,64.2,1.0,skoda.csv,3921
+Toyota,RAV4,2016,22499,Automatic,18194,Hybrid,20,55.4,2.5,toyota.csv,735
+BMW,3 Series,2020,42995,Automatic,7500,Petrol,145,33.6,3.0,bmw.csv,5172
+Toyota,C-HR,2019,23466,Automatic,6164,Hybrid,135,74.3,1.8,toyota.csv,5895
+BMW,4 Series,2015,13975,Automatic,70381,Diesel,145,55.4,3.0,bmw.csv,7376
+Ford,Focus,2017,11389,Manual,36608,Diesel,145,74.3,1.5,ford.csv,14664
+Audi,A4,2017,17992,Manual,21180,Diesel,145,74.3,2.0,audi.csv,3658
+Skoda,Fabia,2019,9499,Manual,7123,Petrol,145,57.7,1.0,skoda.csv,2061
+BMW,X2,2018,23000,Semi-Auto,10342,Petrol,145,39.2,2.0,bmw.csv,4392
+Ford,Fiesta,2017,7890,Manual,39876,Petrol,0,65.7,1.0,ford.csv,2816
+Audi,Q3,2017,19445,Manual,21113,Petrol,150,49.6,1.4,audi.csv,9365
+Audi,Q7,2018,48000,Automatic,32093,Diesel,150,39.2,4.0,audi.csv,10139
+Toyota,Aygo,2019,10995,Manual,66,Petrol,145,57.7,1.0,toyota.csv,5004
+Audi,A6,2016,16500,Semi-Auto,65379,Diesel,30,61.4,2.0,audi.csv,3427
+Toyota,Aygo,2015,5610,Manual,33344,Petrol,0,69.0,1.0,toyota.csv,3937
+Ford,Focus,2016,8999,Manual,18086,Petrol,20,60.1,1.0,ford.csv,14913
+Toyota,Corolla,2019,23505,Automatic,9264,Hybrid,135,78.5,1.8,toyota.csv,254
+BMW,1 Series,2014,14995,Automatic,46000,Petrol,235,37.7,3.0,bmw.csv,9773
+BMW,1 Series,2016,14998,Semi-Auto,25253,Petrol,125,54.3,1.5,bmw.csv,967
+BMW,4 Series,2019,26450,Semi-Auto,3376,Diesel,145,60.1,2.0,bmw.csv,5331
+Toyota,Aygo,2018,7495,Manual,27537,Petrol,145,68.9,1.0,toyota.csv,4152
+BMW,3 Series,2020,36995,Semi-Auto,1523,Diesel,145,50.4,2.0,bmw.csv,4046
+Ford,Fiesta,2018,9000,Manual,18340,Petrol,150,64.2,1.1,ford.csv,13257
+BMW,3 Series,2018,21490,Semi-Auto,18385,Petrol,145,48.7,2.0,bmw.csv,976
+Skoda,Octavia,2019,13690,Automatic,13393,Diesel,145,72.4,1.6,skoda.csv,39
+Skoda,Octavia,2014,8995,Manual,52400,Diesel,0,74.3,1.6,skoda.csv,4200
+Toyota,Yaris,2017,12699,Automatic,19088,Hybrid,140,76.3,1.5,toyota.csv,2616
+Ford,Fiesta,2019,17995,Manual,2744,Petrol,145,60.1,1.0,ford.csv,9815
+Ford,Fiesta,2014,8000,Manual,21155,Petrol,0,65.7,1.0,ford.csv,15322
+BMW,2 Series,2020,22999,Semi-Auto,5000,Petrol,145,50.4,1.5,bmw.csv,6199
+Ford,Ka+,2018,7750,Manual,9168,Petrol,145,57.7,1.2,ford.csv,7646
+Skoda,Yeti Outdoor,2017,13995,Semi-Auto,11720,Petrol,125,51.4,1.2,skoda.csv,2587
+Ford,Fiesta,2009,5290,Automatic,53000,Petrol,200,43.4,1.4,ford.csv,17077
+Audi,Q7,2017,49900,Automatic,26979,Diesel,145,39.2,4.0,audi.csv,6285
+Audi,A1,2017,13491,Semi-Auto,15712,Petrol,20,64.2,1.0,audi.csv,3070
+Ford,Fiesta,2018,14500,Manual,6436,Petrol,145,55.4,1.0,ford.csv,4999
+Ford,Focus,2017,11370,Manual,14090,Diesel,145,74.3,1.5,ford.csv,8457
+Ford,Focus,2015,6730,Manual,78164,Diesel,20,67.3,1.6,ford.csv,6449
+Ford,Focus,2019,15298,Automatic,10493,Petrol,145,48.7,1.0,ford.csv,8206
+Toyota,Yaris,2014,12000,Automatic,13974,Hybrid,0,78.0,1.5,toyota.csv,2315
+Skoda,Octavia,2017,13950,Semi-Auto,12679,Petrol,145,57.7,1.4,skoda.csv,3628
+BMW,X5,2019,52000,Semi-Auto,6500,Diesel,145,37.7,3.0,bmw.csv,321
+Ford,Focus,2019,16000,Manual,10263,Petrol,145,58.9,1.0,ford.csv,8766
+Skoda,Citigo,2018,6995,Manual,28300,Petrol,145,64.2,1.0,skoda.csv,1797
+Ford,Mondeo,2016,11500,Manual,24000,Diesel,0,78.5,1.5,ford.csv,14038
+Ford,Fiesta,2017,8880,Manual,8660,Petrol,145,64.2,1.1,ford.csv,9690
+Ford,Focus,2018,11091,Manual,20745,Petrol,145,60.1,1.0,ford.csv,3489
+Ford,Mustang,2019,41000,Semi-Auto,678,Petrol,145,22.1,5.0,ford.csv,9697
+Toyota,Prius,2019,23998,Automatic,3700,Hybrid,135,64.2,1.8,toyota.csv,6145
+Ford,Kuga,2017,16065,Manual,11087,Diesel,125,60.1,2.0,ford.csv,8573
+Ford,Fiesta,2015,7830,Manual,37109,Petrol,0,65.7,1.0,ford.csv,13730
+BMW,2 Series,2019,22753,Semi-Auto,8020,Diesel,145,65.7,2.0,bmw.csv,5594
+BMW,2 Series,2015,16000,Semi-Auto,29788,Diesel,30,64.2,2.0,bmw.csv,2668
+Toyota,Aygo,2017,7190,Manual,21596,Petrol,145,69.0,1.0,toyota.csv,4148
+BMW,1 Series,2013,11497,Manual,72000,Petrol,305,35.3,3.0,bmw.csv,8244
+Audi,A6,2016,24000,Semi-Auto,35260,Diesel,160,50.4,3.0,audi.csv,4179
+Audi,Q3,2020,33462,Semi-Auto,7914,Diesel,145,48.7,2.0,audi.csv,381
+BMW,3 Series,2016,13100,Manual,47821,Diesel,30,64.2,2.0,bmw.csv,10587
+Toyota,C-HR,2018,20995,Automatic,23406,Hybrid,140,74.3,1.8,toyota.csv,5631
+Toyota,Auris,2014,11498,Automatic,22409,Hybrid,0,74.3,1.8,toyota.csv,2955
+Ford,Focus,2019,16498,Automatic,13701,Petrol,145,41.5,1.0,ford.csv,7983
+BMW,X5,2016,28299,Automatic,40732,Hybrid,0,85.6,2.0,bmw.csv,7961
+Ford,Fiesta,2014,7491,Manual,33909,Petrol,0,65.7,1.0,ford.csv,5758
+Toyota,Aygo,2015,5498,Manual,27300,Petrol,0,69.0,1.0,toyota.csv,4384
+Audi,A6,2016,11499,Manual,87234,Diesel,30,61.4,2.0,audi.csv,8565
+Toyota,C-HR,2017,17498,Automatic,23971,Hybrid,140,74.3,1.8,toyota.csv,5719
+BMW,1 Series,2016,15100,Automatic,21748,Diesel,20,67.3,2.0,bmw.csv,10277
+Toyota,Yaris,2018,13495,Automatic,18324,Hybrid,135,76.3,1.5,toyota.csv,2647
+Toyota,Verso,2017,12990,Semi-Auto,19807,Petrol,200,42.8,1.8,toyota.csv,6504
+Audi,A5,2018,29990,Automatic,9735,Diesel,145,58.9,3.0,audi.csv,9219
+BMW,5 Series,2019,31995,Semi-Auto,1912,Diesel,145,65.7,2.0,bmw.csv,4532
+Toyota,Auris,2016,13192,Automatic,29847,Hybrid,0,78.5,1.8,toyota.csv,3217
+Ford,Kuga,2014,10582,Manual,38547,Diesel,145,53.3,2.0,ford.csv,2837
+Skoda,Karoq,2019,20445,Manual,1290,Petrol,145,52.3,1.5,skoda.csv,715
+Ford,Fiesta,2010,3695,Manual,57440,Petrol,125,50.4,1.2,ford.csv,16439
+Ford,Fiesta,2014,7200,Manual,37073,Petrol,30,54.3,1.2,ford.csv,9042
+Ford,Fiesta,2018,11600,Manual,13792,Petrol,145,65.7,1.0,ford.csv,4930
+Audi,Q2,2019,22444,Manual,4462,Diesel,150,49.6,1.6,audi.csv,1542
+Audi,A3,2017,19995,Semi-Auto,12214,Petrol,145,57.7,1.5,audi.csv,5282
+BMW,X3,2013,5299,Semi-Auto,26000,Diesel,165,50.4,2.0,bmw.csv,1065
+Ford,Grand C-MAX,2017,12850,Manual,8764,Diesel,30,64.2,1.5,ford.csv,2954
+Ford,Focus,2015,8000,Manual,44429,Diesel,0,74.3,1.5,ford.csv,1851
+Skoda,Citigo,2017,6495,Manual,38581,Petrol,20,64.2,1.0,skoda.csv,2651
+Audi,A3,2013,8799,Manual,55856,Diesel,0,74.3,1.6,audi.csv,8452
+Skoda,Scala,2020,17980,Automatic,1000,Petrol,150,47.1,1.0,skoda.csv,5998
+Audi,A4,2019,25472,Manual,3134,Petrol,145,38.2,2.0,audi.csv,7611
+BMW,X1,2019,24775,Manual,6786,Petrol,145,51.4,1.5,bmw.csv,2731
+Skoda,Superb,2017,13498,Semi-Auto,48180,Diesel,125,61.4,2.0,skoda.csv,751
+Audi,A1,2017,17565,Semi-Auto,8965,Petrol,30,70.6,1.4,audi.csv,2563
+BMW,X1,2017,19790,Semi-Auto,22579,Petrol,160,44.8,2.0,bmw.csv,4910
+Audi,A4,2017,16380,Manual,38331,Diesel,20,68.9,2.0,audi.csv,2064
+BMW,X5,2019,49980,Automatic,3951,Diesel,145,37.7,3.0,bmw.csv,3145
+Ford,Fiesta,2013,5490,Manual,45740,Petrol,30,54.3,1.2,ford.csv,9908
+BMW,X2,2019,25950,Automatic,3078,Petrol,145,36.2,2.0,bmw.csv,7404
+Audi,A4,2014,13141,Semi-Auto,28510,Diesel,125,57.6,2.0,audi.csv,5183
+Ford,Focus,2015,8000,Manual,50000,Petrol,20,60.1,1.0,ford.csv,15230
+Ford,Fiesta,2016,7795,Manual,46891,Petrol,0,65.7,1.0,ford.csv,8830
+Audi,A4,2018,19485,Semi-Auto,10,Petrol,145,53.3,1.4,audi.csv,303
+Ford,Galaxy,2016,15899,Manual,39886,Diesel,125,56.5,2.0,ford.csv,11300
+Audi,A5,2016,16750,Automatic,48000,Diesel,160,52.3,2.0,audi.csv,7686
+Audi,Q2,2019,20995,Manual,9388,Diesel,145,49.6,1.6,audi.csv,7560
+Toyota,Aygo,2019,9450,Manual,3083,Petrol,145,57.7,1.0,toyota.csv,4825
+Audi,Q3,2017,21888,Semi-Auto,18203,Diesel,150,53.3,2.0,audi.csv,6434
+BMW,X5,2008,7998,Automatic,86800,Diesel,325,34.9,3.0,bmw.csv,9603
+Skoda,Citigo,2017,7295,Manual,6889,Petrol,150,64.2,1.0,skoda.csv,235
+Audi,A6,2019,31900,Automatic,50,Diesel,145,47.9,2.0,audi.csv,9441
+Toyota,Aygo,2016,7695,Semi-Auto,41515,Petrol,0,67.0,1.0,toyota.csv,4821
+Audi,A6,2014,12691,Semi-Auto,84000,Diesel,205,44.8,3.0,audi.csv,2610
+Audi,A4,2017,16498,Manual,13122,Petrol,145,52.3,1.4,audi.csv,629
+Audi,Q3,2018,23690,Semi-Auto,29933,Petrol,145,40.4,2.0,audi.csv,2738
+Toyota,Yaris,2016,8995,Manual,24000,Petrol,30,58.0,1.3,toyota.csv,2191
+Ford,Fiesta,2016,8799,Manual,23641,Petrol,0,65.7,1.0,ford.csv,16524
+Audi,A5,2019,29950,Semi-Auto,2888,Petrol,145,39.8,2.0,audi.csv,6322
+Skoda,Octavia,2016,14499,Manual,16855,Diesel,30,64.2,2.0,skoda.csv,5712
+Skoda,Octavia,2017,11490,Manual,26607,Petrol,30,55.4,1.4,skoda.csv,2900
+BMW,3 Series,2017,18690,Automatic,40097,Diesel,145,64.2,2.0,bmw.csv,4074
+Audi,A3,2019,21000,Semi-Auto,3000,Petrol,145,40.9,2.0,audi.csv,6091
+Toyota,Aygo,2017,9880,Automatic,9149,Other,145,67.3,1.0,toyota.csv,5537
+BMW,2 Series,2019,20980,Semi-Auto,6235,Petrol,145,50.4,1.5,bmw.csv,3523
+BMW,3 Series,2019,27990,Manual,3319,Diesel,145,54.3,2.0,bmw.csv,5933
+Skoda,Octavia,2019,19000,Automatic,7000,Petrol,145,47.9,2.0,skoda.csv,25
+Ford,B-MAX,2018,9000,Manual,31894,Petrol,145,55.4,1.0,ford.csv,10641
+Audi,A4,2016,11795,Manual,79500,Diesel,20,70.6,2.0,audi.csv,9262
+Skoda,Kodiaq,2019,23000,Automatic,9455,Petrol,145,34.0,1.5,skoda.csv,1431
+Toyota,Corolla,2019,22990,Automatic,5268,Hybrid,135,72.4,2.0,toyota.csv,134
+Audi,Q3,2014,12300,Automatic,43195,Diesel,200,47.9,2.0,audi.csv,37
+Audi,Q3,2019,29990,Semi-Auto,7805,Petrol,145,31.7,2.0,audi.csv,6484
+Toyota,Yaris,2018,9680,Manual,12714,Petrol,145,65.7,1.0,toyota.csv,1516
+Audi,A1,2019,20726,Automatic,3221,Petrol,145,47.1,1.0,audi.csv,3061
+Ford,Fiesta,2019,17530,Semi-Auto,15,Petrol,145,48.7,1.0,ford.csv,4390
+Audi,Q2,2019,20995,Manual,9840,Petrol,150,42.8,1.5,audi.csv,2329
+Ford,Kuga,2017,13700,Manual,25730,Diesel,125,60.1,2.0,ford.csv,17581
+Ford,Focus,2019,17491,Automatic,9389,Petrol,145,50.4,1.0,ford.csv,10351
+Toyota,C-HR,2019,25700,Automatic,3066,Hybrid,135,74.3,1.8,toyota.csv,5810
+Skoda,Fabia,2017,9995,Manual,20569,Petrol,150,64.2,1.0,skoda.csv,2261
+Audi,A3,2015,12498,Manual,68137,Diesel,30,65.7,2.0,audi.csv,1399
+Ford,Fiesta,2017,10750,Automatic,11108,Petrol,0,57.7,1.0,ford.csv,10294
+Ford,Focus,2017,11998,Manual,7690,Petrol,150,60.1,1.0,ford.csv,326
+Ford,Ka+,2018,8900,Manual,12276,Petrol,145,47.9,1.2,ford.csv,13106
+Toyota,RAV4,2017,20498,Automatic,20829,Hybrid,135,57.6,2.5,toyota.csv,495
+Toyota,Auris,2015,8095,Manual,47541,Petrol,145,46.3,1.6,toyota.csv,3264
+Skoda,Fabia,2016,7990,Manual,35116,Petrol,20,58.8,1.2,skoda.csv,4483
+BMW,2 Series,2019,25980,Semi-Auto,5072,Diesel,145,48.7,2.0,bmw.csv,1990
+Audi,A1,2016,9499,Manual,29793,Diesel,0,80.7,1.6,audi.csv,2469
+Ford,C-MAX,2017,8699,Manual,41804,Petrol,160,44.1,1.6,ford.csv,16061
+Ford,Focus,2018,10990,Manual,22947,Petrol,145,60.1,1.0,ford.csv,12446
+Skoda,Fabia,2018,6995,Manual,28676,Petrol,145,57.7,1.0,skoda.csv,721
+Toyota,Prius,2016,20000,Automatic,37000,Hybrid,0,85.6,1.8,toyota.csv,6210
+BMW,3 Series,2014,12317,Automatic,49998,Diesel,145,57.6,2.0,bmw.csv,4123
+Skoda,Karoq,2019,21250,Manual,4191,Diesel,145,49.6,2.0,skoda.csv,5885
+Toyota,Aygo,2019,10722,Semi-Auto,1421,Petrol,150,56.5,1.0,toyota.csv,5088
+Toyota,Aygo,2015,6750,Manual,33365,Petrol,0,69.0,1.0,toyota.csv,5433
+Skoda,Octavia,2017,16500,Semi-Auto,46086,Diesel,145,56.5,2.0,skoda.csv,1129
+Ford,Fiesta,2019,16000,Manual,12595,Petrol,145,55.4,1.0,ford.csv,7011
+Ford,Focus,2019,15298,Automatic,12779,Petrol,145,48.7,1.0,ford.csv,1031
+Audi,Q7,2016,32500,Automatic,32486,Diesel,205,47.9,3.0,audi.csv,10140
+Toyota,Verso,2016,11295,Manual,37305,Diesel,30,62.8,1.6,toyota.csv,6465
+Ford,Focus,2017,11599,Manual,40820,Petrol,150,50.4,1.5,ford.csv,7033
+Ford,Kuga,2018,16995,Manual,34690,Diesel,145,60.1,2.0,ford.csv,125
+Ford,Fiesta,2016,7695,Manual,43680,Diesel,0,88.3,1.5,ford.csv,16874
+BMW,3 Series,2019,30850,Automatic,7624,Diesel,145,48.7,2.0,bmw.csv,7778
+Audi,A3,2014,8499,Manual,32379,Diesel,0,74.3,1.6,audi.csv,8105
+Audi,Q5,2012,15999,Automatic,50000,Diesel,195,47.1,2.0,audi.csv,7780
+Toyota,Yaris,2015,11500,Automatic,14864,Hybrid,0,78.0,1.5,toyota.csv,1247
+BMW,X1,2016,20000,Automatic,18829,Petrol,160,44.8,2.0,bmw.csv,7996
+BMW,X6,2020,54975,Semi-Auto,1075,Petrol,150,26.4,3.0,bmw.csv,2710
+BMW,3 Series,2019,37750,Automatic,5000,Diesel,145,47.9,3.0,bmw.csv,6468
+BMW,4 Series,2018,26980,Semi-Auto,6173,Petrol,150,41.5,3.0,bmw.csv,4169
+Ford,Focus,2018,14600,Manual,11033,Petrol,145,58.9,1.0,ford.csv,12282
+BMW,X3,2012,11995,Automatic,72040,Diesel,160,50.4,2.0,bmw.csv,9745
+Audi,A3,2017,18200,Semi-Auto,18052,Diesel,145,61.4,2.0,audi.csv,2671
+Audi,Q3,2014,11698,Manual,65959,Diesel,160,49.6,2.0,audi.csv,171
+BMW,2 Series,2017,16250,Semi-Auto,23374,Diesel,150,65.7,2.0,bmw.csv,5735
+Skoda,Yeti Outdoor,2017,16590,Manual,24188,Petrol,160,44.8,1.4,skoda.csv,3488
+Toyota,C-HR,2018,20950,Automatic,12700,Hybrid,135,74.3,1.8,toyota.csv,6014
+BMW,3 Series,2017,19698,Semi-Auto,20313,Diesel,145,56.5,3.0,bmw.csv,314
+Ford,Fiesta,2017,9789,Semi-Auto,21899,Petrol,0,57.7,1.0,ford.csv,15200
+Skoda,Fabia,2018,8995,Manual,23292,Petrol,150,64.2,1.0,skoda.csv,2589
+Toyota,Yaris,2018,9900,Manual,16806,Petrol,150,58.9,1.5,toyota.csv,1631
+Ford,EcoSport,2019,18495,Manual,1350,Petrol,145,51.4,1.0,ford.csv,17016
+Ford,S-MAX,2017,17800,Manual,27547,Diesel,145,56.5,2.0,ford.csv,10630
+Toyota,Yaris,2017,11000,Automatic,9231,Petrol,30,58.0,1.3,toyota.csv,1219
+Audi,A1,2014,7295,Manual,98520,Diesel,20,68.9,2.0,audi.csv,9233
+Toyota,GT86,2014,13000,Manual,39761,Petrol,265,36.2,2.0,toyota.csv,63
+Toyota,Yaris,2017,7998,Manual,63978,Petrol,150,56.5,1.5,toyota.csv,1566
+Ford,Focus,2018,12300,Manual,29568,Diesel,145,80.7,1.5,ford.csv,17568
+Skoda,Kodiaq,2019,23995,Automatic,150,Petrol,145,37.7,1.5,skoda.csv,4037
+BMW,3 Series,2017,18612,Semi-Auto,25000,Diesel,30,64.2,2.0,bmw.csv,1314
+Audi,A3,2019,20895,Manual,6922,Diesel,145,51.4,1.6,audi.csv,2390
+BMW,6 Series,2016,20999,Automatic,43483,Diesel,200,49.6,3.0,bmw.csv,9617
+Toyota,Yaris,2016,13995,Automatic,10924,Hybrid,0,78.0,1.5,toyota.csv,1892
+Skoda,Octavia,2017,14999,Semi-Auto,40741,Diesel,125,58.9,2.0,skoda.csv,1768
+Toyota,Auris,2013,6095,Manual,55707,Diesel,20,67.3,1.4,toyota.csv,3139
+BMW,3 Series,2016,15030,Semi-Auto,43482,Diesel,30,64.2,2.0,bmw.csv,2858
+Ford,EcoSport,2014,7495,Manual,37544,Diesel,30,61.4,1.5,ford.csv,6056
+Audi,Q3,2019,26495,Manual,5000,Petrol,145,39.8,1.5,audi.csv,2559
+Audi,A3,2016,16490,Manual,39000,Diesel,125,57.6,2.0,audi.csv,5025
+Ford,Fiesta,2017,8495,Manual,27983,Petrol,125,54.3,1.2,ford.csv,6956
+Skoda,Superb,2019,16490,Manual,9519,Diesel,145,65.7,2.0,skoda.csv,5802
+BMW,1 Series,2012,6795,Manual,75900,Diesel,30,62.8,2.0,bmw.csv,7340
+Audi,Q7,2017,35995,Semi-Auto,33165,Diesel,200,47.9,3.0,audi.csv,491
+Audi,A4,2017,19000,Manual,21000,Diesel,150,64.2,2.0,audi.csv,7715
+Ford,Kuga,2018,20250,Manual,4368,Petrol,145,39.2,1.5,ford.csv,11959
+Ford,Focus,2016,9999,Manual,42315,Petrol,20,60.1,1.0,ford.csv,3754
+Ford,Fiesta,2017,10499,Manual,31803,Petrol,145,65.7,1.0,ford.csv,14731
+Ford,Fiesta,2014,7360,Manual,28000,Petrol,0,65.7,1.0,ford.csv,2886
+Audi,A4,2017,17000,Manual,14068,Petrol,145,51.4,1.4,audi.csv,109
+Skoda,Yeti Outdoor,2015,12495,Semi-Auto,25473,Diesel,165,51.4,2.0,skoda.csv,3412
+Audi,Q3,2016,17395,Manual,34500,Diesel,160,49.6,2.0,audi.csv,743
+BMW,4 Series,2016,17127,Semi-Auto,34479,Diesel,30,65.7,2.0,bmw.csv,6151
+Skoda,Octavia,2019,16991,Manual,11443,Petrol,150,48.7,1.0,skoda.csv,1583
+Skoda,Fabia,2015,8495,Manual,22000,Petrol,20,58.8,1.2,skoda.csv,1105
+Skoda,Octavia,2016,14400,Manual,43763,Diesel,30,62.8,2.0,skoda.csv,5329
+Toyota,Yaris,2018,13195,Automatic,12391,Hybrid,135,76.3,1.5,toyota.csv,1421
+Ford,Focus,2016,9499,Manual,31309,Petrol,20,60.1,1.0,ford.csv,14666
+Toyota,Avensis,2018,16495,Automatic,20989,Petrol,145,47.1,1.8,toyota.csv,6393
+Audi,A6,2016,17970,Manual,20271,Diesel,30,61.4,2.0,audi.csv,8275
+Audi,Q3,2017,16000,Automatic,47482,Petrol,150,47.9,1.4,audi.csv,35
+BMW,1 Series,2017,16480,Manual,21344,Diesel,145,62.8,2.0,bmw.csv,2992
+Ford,Fiesta,2018,14999,Manual,7298,Petrol,145,58.9,1.0,ford.csv,7370
+Audi,Q2,2019,21950,Semi-Auto,2468,Diesel,145,46.3,1.6,audi.csv,7131
+Audi,Q5,2017,27505,Semi-Auto,33761,Petrol,145,40.4,2.0,audi.csv,3336
+BMW,3 Series,2009,5999,Automatic,120000,Petrol,305,34.0,3.0,bmw.csv,9981
+Audi,R8,2013,54850,Semi-Auto,10800,Petrol,570,22.4,4.2,audi.csv,5056
+Ford,Kuga,2019,19750,Automatic,1000,Petrol,145,28.8,1.5,ford.csv,6415
+Skoda,Kamiq,2020,22500,Semi-Auto,2500,Diesel,145,52.3,1.6,skoda.csv,1511
+Ford,Ka+,2017,8495,Manual,8887,Petrol,145,57.7,1.2,ford.csv,10224
+Toyota,Hilux,2019,24995,Automatic,1950,Diesel,260,36.2,2.4,toyota.csv,6568
+Audi,Q2,2019,24990,Semi-Auto,3624,Petrol,145,40.9,1.5,audi.csv,5085
+Ford,Fiesta,2019,14995,Manual,4800,Petrol,150,60.1,1.0,ford.csv,4962
+Audi,A3,2020,27490,Automatic,1350,Diesel,145,51.4,2.0,audi.csv,9371
+Ford,Fiesta,2018,9395,Manual,19000,Petrol,150,64.2,1.1,ford.csv,1569
+Ford,Fiesta,2017,13991,Manual,14294,Petrol,145,47.9,1.6,ford.csv,5902
+Skoda,Octavia,2019,17570,Automatic,2250,Diesel,145,70.6,1.6,skoda.csv,5850
+Skoda,Yeti Outdoor,2017,13795,Semi-Auto,20959,Petrol,150,51.4,1.2,skoda.csv,4819
+Toyota,C-HR,2016,20562,Automatic,18738,Hybrid,0,74.3,1.8,toyota.csv,5826
+Audi,A7,2017,37500,Semi-Auto,25000,Petrol,145,29.7,4.0,audi.csv,4224
+BMW,1 Series,2018,15000,Automatic,9951,Petrol,145,37.2,1.5,bmw.csv,10600
+Skoda,Yeti,2016,10747,Semi-Auto,20967,Petrol,125,51.4,1.2,skoda.csv,2311
+Toyota,Yaris,2019,11995,Manual,10105,Petrol,145,47.9,1.5,toyota.csv,1448
+Skoda,Octavia,2016,11990,Semi-Auto,24676,Petrol,30,58.9,1.4,skoda.csv,2764
+Toyota,C-HR,2018,17998,Automatic,18657,Hybrid,135,74.3,1.8,toyota.csv,5616
+BMW,M4,2017,34890,Semi-Auto,32329,Petrol,145,34.0,3.0,bmw.csv,3579
+Skoda,Citigo,2016,6110,Manual,16184,Petrol,20,62.8,1.0,skoda.csv,3738
+Toyota,Yaris,2018,13695,Automatic,9165,Hybrid,140,76.3,1.5,toyota.csv,2499
+BMW,3 Series,2017,15500,Automatic,54590,Petrol,150,47.9,2.0,bmw.csv,9267
+Ford,Fiesta,2017,8400,Manual,14448,Petrol,145,54.3,1.2,ford.csv,1979
+BMW,Z4,2020,50800,Semi-Auto,1142,Petrol,145,33.2,3.0,bmw.csv,4247
+Audi,A4,2019,23495,Automatic,8177,Diesel,145,51.4,2.0,audi.csv,5656
+BMW,X6,2018,36498,Semi-Auto,4015,Diesel,145,47.1,3.0,bmw.csv,1087
+Toyota,Verso,2017,15400,Automatic,31556,Petrol,160,43.5,1.8,toyota.csv,6533
+BMW,3 Series,2019,31995,Automatic,13978,Diesel,145,52.3,2.0,bmw.csv,5048
+Audi,A3,2019,33500,Automatic,9784,Petrol,145,33.2,2.0,audi.csv,3834
+Skoda,Fabia,2015,8985,Semi-Auto,22409,Petrol,20,60.1,1.2,skoda.csv,3016
+Audi,Q7,2016,29990,Semi-Auto,57000,Diesel,200,47.9,3.0,audi.csv,5784
+BMW,2 Series,2019,22995,Automatic,1247,Diesel,145,68.9,2.0,bmw.csv,4147
+Toyota,Yaris,2015,11990,Automatic,36059,Hybrid,0,78.0,1.5,toyota.csv,1447
+Skoda,Scala,2019,20495,Semi-Auto,20,Petrol,145,47.1,1.0,skoda.csv,582
+BMW,3 Series,2014,11180,Automatic,60015,Diesel,30,62.8,2.0,bmw.csv,2181
+Ford,Fiesta,2018,10500,Manual,17050,Petrol,150,58.9,1.0,ford.csv,13307
+Ford,Focus,2019,17495,Manual,7471,Petrol,145,49.6,1.0,ford.csv,10057
+Skoda,Superb,2018,18995,Semi-Auto,26681,Diesel,150,62.8,2.0,skoda.csv,4742
+BMW,3 Series,2019,39020,Semi-Auto,7537,Diesel,145,43.5,3.0,bmw.csv,4757
+Toyota,C-HR,2017,14750,Manual,16996,Petrol,150,47.9,1.2,toyota.csv,5806
+Audi,A1,2019,23490,Semi-Auto,2568,Petrol,145,44.8,1.5,audi.csv,7273
+Ford,Focus,2015,9991,Manual,28351,Diesel,0,74.3,1.5,ford.csv,1367
+Audi,Q2,2019,20430,Manual,3841,Diesel,145,49.6,1.6,audi.csv,8502
+Toyota,C-HR,2016,20995,Automatic,27954,Hybrid,0,74.3,1.8,toyota.csv,5881
+BMW,5 Series,2018,24998,Semi-Auto,21756,Diesel,150,60.1,2.0,bmw.csv,4162
+Skoda,Scala,2019,14895,Manual,3250,Petrol,145,49.6,1.0,skoda.csv,1207
+Ford,Fiesta,2015,7995,Manual,59255,Diesel,0,88.3,1.5,ford.csv,3113
+Audi,RS6,2014,37000,Automatic,59894,Petrol,555,28.8,4.0,audi.csv,4127
+Audi,A3,2017,22689,Semi-Auto,28151,Petrol,160,43.5,2.0,audi.csv,1608
+Toyota,Aygo,2019,8491,Manual,2294,Petrol,145,56.5,1.0,toyota.csv,5392
+Ford,Focus,2015,9498,Manual,29901,Diesel,0,74.3,1.5,ford.csv,971
+Audi,Q5,2017,28190,Automatic,29311,Petrol,145,40.4,2.0,audi.csv,9152
+BMW,4 Series,2018,21216,Semi-Auto,11685,Diesel,145,65.7,2.0,bmw.csv,2521
+BMW,X1,2014,12901,Semi-Auto,65912,Diesel,165,52.3,2.0,bmw.csv,6705
+Ford,Kuga,2016,12454,Manual,35755,Diesel,125,60.1,2.0,ford.csv,14233
+Audi,A1,2013,7900,Manual,67409,Diesel,0,74.3,1.6,audi.csv,10092
+Skoda,Octavia,2016,13495,Manual,47271,Diesel,30,62.8,2.0,skoda.csv,3403
+Ford,Fiesta,2018,11491,Manual,10600,Petrol,145,65.7,1.0,ford.csv,7538
+Skoda,Fabia,2013,5995,Manual,36524,Petrol,125,54.3,1.2,skoda.csv,2657
+Ford,Mondeo,2018,14399,Automatic,22645,Diesel,145,45.6,2.0,ford.csv,14390
+Audi,Q3,2017,25312,Semi-Auto,20323,Petrol,145,40.4,2.0,audi.csv,2684
+Audi,Q3,2016,16596,Manual,28448,Petrol,125,50.4,1.4,audi.csv,4661
+Ford,Fiesta,2013,6999,Manual,39580,Petrol,0,65.7,1.0,ford.csv,10147
+Toyota,Aygo,2019,11000,Automatic,3012,Other,145,55.4,1.0,toyota.csv,5477
+Audi,A6,2019,43888,Semi-Auto,8735,Diesel,145,37.7,3.0,audi.csv,1799
+Skoda,Kodiaq,2020,30995,Automatic,6550,Diesel,145,44.8,2.0,skoda.csv,3157
+Skoda,Superb,2018,21500,Semi-Auto,33026,Petrol,145,30.1,2.0,skoda.csv,4969
+BMW,1 Series,2017,11850,Manual,32285,Diesel,150,68.9,2.0,bmw.csv,10168
+BMW,1 Series,2019,19999,Semi-Auto,16106,Diesel,145,67.3,2.0,bmw.csv,5067
+Audi,A4,2019,25990,Semi-Auto,5987,Petrol,145,38.2,2.0,audi.csv,319
+BMW,5 Series,2018,25995,Semi-Auto,30418,Diesel,145,60.1,3.0,bmw.csv,4561
+Audi,A3,2019,32500,Semi-Auto,9292,Petrol,150,34.9,2.0,audi.csv,4860
+Skoda,Superb,2020,33795,Semi-Auto,1000,Hybrid,140,188.3,1.4,skoda.csv,4214
+Skoda,Kodiaq,2020,32090,Automatic,6637,Diesel,150,39.2,2.0,skoda.csv,5967
+Toyota,Hilux,2017,17998,Manual,39094,Diesel,260,40.4,2.4,toyota.csv,6576
+BMW,X3,2016,15495,Manual,60813,Diesel,160,52.3,2.0,bmw.csv,5604
+Ford,Focus,2019,16500,Manual,2901,Petrol,150,58.9,1.0,ford.csv,5959
+Toyota,Auris,2017,10761,Manual,21951,Petrol,145,58.9,1.2,toyota.csv,3462
+BMW,X3,2019,31840,Semi-Auto,5687,Diesel,145,54.3,2.0,bmw.csv,4114
+BMW,1 Series,2019,31070,Automatic,6000,Petrol,145,34.5,2.0,bmw.csv,1424
+Skoda,Fabia,2014,4760,Manual,28000,Petrol,125,49.6,1.2,skoda.csv,1772
+Audi,A1,2016,10994,Manual,36951,Petrol,0,67.3,1.0,audi.csv,805
+Audi,A1,2017,12495,Manual,25747,Petrol,0,67.3,1.0,audi.csv,541
+Toyota,RAV4,2013,9495,Manual,55389,Diesel,125,57.6,2.0,toyota.csv,759
+Audi,A1,2019,20000,Semi-Auto,5000,Petrol,145,45.6,1.0,audi.csv,4436
+BMW,X2,2019,28499,Semi-Auto,8550,Diesel,145,48.7,2.0,bmw.csv,5077
+Skoda,Karoq,2018,17450,Manual,13994,Diesel,150,61.4,1.6,skoda.csv,2678
+Audi,A1,2019,21780,Semi-Auto,6661,Petrol,150,47.1,1.0,audi.csv,2377
+Ford,Fiesta,2019,16498,Manual,3124,Petrol,145,58.9,1.0,ford.csv,1782
+BMW,X4,2017,26191,Semi-Auto,37114,Diesel,200,47.9,3.0,bmw.csv,1890
+Toyota,Yaris,2007,2995,Manual,63400,Petrol,160,47.1,1.3,toyota.csv,2710
+BMW,X3,2019,31980,Semi-Auto,4647,Diesel,145,54.3,2.0,bmw.csv,3927
+Audi,A6,2019,28360,Semi-Auto,15700,Diesel,145,47.9,2.0,audi.csv,4633
+Skoda,Superb,2016,13990,Semi-Auto,26365,Diesel,30,62.8,2.0,skoda.csv,4901
+Toyota,Yaris,2019,11595,Manual,8559,Petrol,145,47.9,1.5,toyota.csv,1587
+Skoda,Octavia,2016,9495,Manual,34840,Diesel,0,80.7,1.6,skoda.csv,5218
+Ford,C-MAX,2018,11950,Manual,10844,Petrol,145,49.6,1.0,ford.csv,4708
+Ford,C-MAX,2017,9050,Manual,30557,Petrol,160,44.1,1.6,ford.csv,5583
+Toyota,RAV4,2017,21692,Automatic,23237,Hybrid,135,57.6,2.5,toyota.csv,648
+Audi,A3,2019,19990,Manual,6989,Petrol,145,44.8,1.5,audi.csv,6463
+Audi,A1,2018,12996,Manual,18876,Petrol,145,55.4,1.4,audi.csv,1085
+BMW,X3,2019,35000,Automatic,3252,Petrol,150,30.4,2.0,bmw.csv,9782
+Skoda,Fabia,2016,5998,Manual,43562,Petrol,20,60.1,1.0,skoda.csv,322
+Toyota,Aygo,2017,6799,Manual,13255,Petrol,145,69.0,1.0,toyota.csv,5320
+Toyota,Yaris,2016,15895,Automatic,11340,Hybrid,0,78.0,1.5,toyota.csv,1975
+Skoda,Superb,2019,18450,Automatic,1000,Petrol,145,36.7,1.5,skoda.csv,3641
+Audi,A1,2016,11000,Manual,39151,Diesel,0,76.3,1.6,audi.csv,7879
+BMW,1 Series,2019,32990,Semi-Auto,3883,Petrol,145,34.5,2.0,bmw.csv,3239
+Toyota,Aygo,2015,6998,Manual,28880,Petrol,0,69.0,1.0,toyota.csv,3823
+Ford,Fiesta,2018,9440,Manual,24456,Petrol,145,65.7,1.0,ford.csv,9912
+Toyota,Aygo,2019,9700,Manual,4532,Petrol,145,57.7,1.0,toyota.csv,4419
+Audi,Q2,2019,21395,Manual,5800,Diesel,145,47.9,1.6,audi.csv,2222
+Audi,A4,2011,9440,Automatic,56000,Diesel,220,42.8,3.0,audi.csv,10198
+BMW,X1,2017,14800,Manual,31518,Diesel,145,60.1,2.0,bmw.csv,137
+BMW,2 Series,2017,13000,Automatic,61818,Other,0,141.2,1.5,bmw.csv,37
+Toyota,Aygo,2019,9995,Manual,6130,Petrol,145,57.7,1.0,toyota.csv,4164
+Skoda,Octavia,2015,12485,Manual,51015,Diesel,30,64.2,2.0,skoda.csv,415
+Audi,A5,2019,27200,Automatic,500,Petrol,145,40.4,2.0,audi.csv,6073
+Audi,A6,2017,22950,Automatic,28700,Diesel,145,58.9,2.0,audi.csv,3741
+Toyota,Yaris,2019,11850,Manual,5855,Petrol,150,58.9,1.5,toyota.csv,2205
+Toyota,Yaris,2017,7850,Manual,35586,Petrol,30,58.0,1.3,toyota.csv,1482
+Audi,A1,2016,10998,Manual,24242,Petrol,0,67.3,1.0,audi.csv,775
+BMW,Z4,2011,10450,Manual,64250,Petrol,305,33.2,2.5,bmw.csv,9841
+Toyota,Yaris,2014,9650,Automatic,46510,Hybrid,0,78.0,1.5,toyota.csv,2216
+Toyota,Yaris,2014,5900,Manual,54360,Petrol,125,51.4,1.3,toyota.csv,2840
+Toyota,Yaris,2019,11995,Manual,6335,Petrol,145,47.9,1.5,toyota.csv,1287
+Toyota,Corolla,2019,22070,Automatic,9304,Hybrid,135,78.5,1.8,toyota.csv,98
+Skoda,Octavia,2019,17950,Automatic,9268,Petrol,150,44.8,1.5,skoda.csv,86
+Ford,Fiesta,2014,6500,Manual,45600,Diesel,0,76.4,1.5,ford.csv,13554
+Skoda,Fabia,2018,8600,Manual,18534,Petrol,145,64.2,1.0,skoda.csv,5393
+Audi,A6,2016,24490,Semi-Auto,39507,Diesel,160,50.4,3.0,audi.csv,1689
+Skoda,Octavia,2018,12690,Manual,37130,Petrol,150,56.5,1.5,skoda.csv,4298
+Audi,Q5,2019,34990,Semi-Auto,8186,Petrol,145,32.1,2.0,audi.csv,5740
+Skoda,Kodiaq,2019,23000,Manual,15,Petrol,150,38.2,1.5,skoda.csv,4443
+Audi,Q2,2017,21250,Semi-Auto,14935,Petrol,145,52.3,1.4,audi.csv,1866
+Audi,Q3,2015,15975,Manual,55000,Diesel,160,49.6,2.0,audi.csv,9752
+Ford,S-MAX,2016,16000,Semi-Auto,34464,Diesel,125,56.5,2.0,ford.csv,12901
+Audi,A4,2019,25491,Manual,500,Petrol,145,39.2,2.0,audi.csv,3501
+Skoda,Yeti Outdoor,2017,13250,Semi-Auto,47000,Petrol,125,51.4,1.2,skoda.csv,5025
+Skoda,Superb,2017,15495,Manual,18674,Diesel,145,64.2,2.0,skoda.csv,2582
+Ford,Kuga,2016,12490,Manual,28989,Diesel,125,60.1,2.0,ford.csv,11986
+Skoda,Octavia,2019,13485,Manual,8905,Diesel,150,68.9,1.6,skoda.csv,2443
+Ford,Edge,2016,18990,Manual,28043,Diesel,160,48.7,2.0,ford.csv,13746
+BMW,2 Series,2019,18887,Automatic,13955,Petrol,145,50.4,1.5,bmw.csv,10757
+Toyota,Aygo,2017,7498,Manual,22558,Petrol,150,68.9,1.0,toyota.csv,4537
+Skoda,Octavia,2019,26895,Semi-Auto,12,Petrol,145,37.2,2.0,skoda.csv,4192
+BMW,X3,2019,30990,Semi-Auto,20423,Petrol,145,30.4,2.0,bmw.csv,1938
+Audi,Q5,2019,38991,Automatic,1200,Petrol,145,32.1,2.0,audi.csv,3488
+Skoda,Yeti,2014,9999,Manual,12256,Diesel,140,55.4,2.0,skoda.csv,6261
+Ford,EcoSport,2017,9031,Manual,26584,Diesel,150,64.2,1.5,ford.csv,5888
+Skoda,Kodiaq,2019,23990,Automatic,150,Petrol,145,37.2,1.5,skoda.csv,4038
+BMW,5 Series,2016,18672,Semi-Auto,25458,Diesel,145,55.4,3.0,bmw.csv,6452
+BMW,X5,2019,44875,Automatic,11918,Diesel,145,37.7,3.0,bmw.csv,3348
+Audi,A6,2015,10795,Automatic,120500,Diesel,30,64.2,2.0,audi.csv,8492
+Skoda,Scala,2020,17650,Semi-Auto,4112,Petrol,145,45.6,1.5,skoda.csv,3276
+BMW,X1,2020,26750,Automatic,1000,Diesel,145,47.9,2.0,bmw.csv,5748
+Ford,Kuga,2019,18998,Manual,13718,Petrol,145,35.3,1.5,ford.csv,5871
+Skoda,Fabia,2017,12995,Semi-Auto,10465,Petrol,20,60.1,1.2,skoda.csv,2152
+Skoda,Fabia,2019,11490,Manual,11380,Petrol,150,61.4,1.0,skoda.csv,5809
+Toyota,C-HR,2018,15110,Manual,11459,Petrol,145,47.9,1.2,toyota.csv,5867
+Skoda,Fabia,2019,12490,Manual,1452,Petrol,145,51.4,1.0,skoda.csv,3913
+Audi,A1,2017,14695,Manual,13555,Petrol,30,55.4,1.4,audi.csv,741
+Skoda,Superb,2016,15350,Automatic,45234,Diesel,30,62.8,2.0,skoda.csv,5633
+Skoda,Kodiaq,2017,15799,Manual,13018,Petrol,145,46.3,1.4,skoda.csv,2496
+Ford,Focus,2017,12498,Manual,9338,Petrol,145,60.1,1.0,ford.csv,172
+Skoda,Yeti Outdoor,2015,11645,Manual,46365,Diesel,160,49.6,2.0,skoda.csv,1676
+Skoda,Rapid,2019,9550,Manual,13579,Petrol,145,58.9,1.0,skoda.csv,5924
+Ford,Focus,2017,8790,Manual,41093,Diesel,145,74.3,1.5,ford.csv,4213
+Skoda,Karoq,2019,19490,Automatic,3000,Diesel,145,62.8,1.6,skoda.csv,3654
+Audi,A5,2018,33990,Automatic,13453,Petrol,145,36.7,3.0,audi.csv,4438
+Skoda,Octavia,2019,21495,Manual,2000,Petrol,145,36.7,2.0,skoda.csv,2557
+Audi,A1,2017,11795,Manual,17384,Petrol,150,57.6,1.4,audi.csv,4083
+Skoda,Kamiq,2020,20950,Manual,1000,Petrol,145,47.1,1.0,skoda.csv,3783
+Skoda,Superb,2019,29750,Semi-Auto,4541,Diesel,145,60.1,2.0,skoda.csv,4118
+Toyota,Yaris,2017,7975,Manual,23257,Petrol,30,58.0,1.3,toyota.csv,1104
+Audi,TT,2020,34995,Semi-Auto,2000,Petrol,150,40.9,2.0,audi.csv,7220
+BMW,2 Series,2019,23250,Semi-Auto,4627,Diesel,145,48.7,2.0,bmw.csv,3821
+Toyota,Yaris,2017,12995,Automatic,21736,Hybrid,0,86.0,1.5,toyota.csv,1361
+Audi,Q5,2011,7495,Manual,139989,Petrol,300,33.6,2.0,audi.csv,8272
+Ford,Mondeo,2016,11000,Manual,26906,Diesel,0,78.5,1.5,ford.csv,6356
+Ford,Galaxy,2017,19000,Semi-Auto,36708,Diesel,145,52.3,2.0,ford.csv,10991
+Toyota,Yaris,2018,11500,Manual,16000,Petrol,145,56.5,1.5,toyota.csv,1387
+Ford,Fiesta,2018,14900,Manual,7606,Petrol,145,58.9,1.0,ford.csv,13146
+Toyota,Prius,2016,17819,Automatic,43463,Hybrid,0,94.1,1.8,toyota.csv,6270
+Toyota,Yaris,2005,2699,Manual,64373,Petrol,145,50.4,1.0,toyota.csv,2666
+Audi,A6,2019,46000,Automatic,6606,Diesel,145,36.2,3.0,audi.csv,771
+Audi,A4,2017,18390,Semi-Auto,54421,Diesel,30,61.4,2.0,audi.csv,3917
+Audi,A4,2017,21995,Semi-Auto,14821,Diesel,145,64.2,3.0,audi.csv,590
+Ford,Kuga,2018,18498,Manual,7796,Diesel,145,54.3,1.5,ford.csv,103
+Skoda,Kodiaq,2019,28621,Automatic,4774,Diesel,150,37.2,2.0,skoda.csv,815
+BMW,3 Series,2020,36995,Automatic,3500,Diesel,145,45.6,3.0,bmw.csv,5124
+Toyota,Auris,2016,8990,Manual,23567,Diesel,20,67.3,1.6,toyota.csv,3364
+Skoda,Octavia,2017,10498,Manual,46549,Petrol,30,55.4,1.4,skoda.csv,2382
+Toyota,Auris,2016,10795,Manual,28879,Petrol,30,58.9,1.2,toyota.csv,3271
+Audi,A3,2016,11500,Manual,36603,Petrol,20,60.1,1.4,audi.csv,10269
+Skoda,Fabia,2019,11950,Manual,4025,Petrol,145,51.4,1.0,skoda.csv,3775
+Audi,Q3,2016,16999,Automatic,49530,Diesel,160,50.4,2.0,audi.csv,9696
+Ford,Focus,2018,10895,Manual,16322,Petrol,150,60.1,1.0,ford.csv,9397
+Toyota,Prius,2019,28590,Automatic,5000,Other,135,217.3,1.8,toyota.csv,6289
+BMW,2 Series,2019,21590,Semi-Auto,10199,Petrol,145,47.9,2.0,bmw.csv,2991
+BMW,Z4,2020,30000,Automatic,110,Petrol,145,38.7,2.0,bmw.csv,7863
+Toyota,Aygo,2016,7300,Manual,21851,Petrol,0,69.0,1.0,toyota.csv,5253
+Ford,Focus,2019,17999,Automatic,14989,Diesel,145,67.3,1.5,ford.csv,11464
+Toyota,Yaris,2018,9795,Manual,35657,Petrol,145,58.9,1.5,toyota.csv,1781
+Toyota,C-HR,2017,21171,Automatic,27965,Hybrid,0,74.3,1.8,toyota.csv,5899
+Skoda,Citigo,2016,6790,Manual,17683,Petrol,20,62.8,1.0,skoda.csv,1058
+BMW,M4,2019,46000,Semi-Auto,1501,Petrol,145,32.5,3.0,bmw.csv,3124
+Toyota,Aygo,2019,12000,Manual,812,Petrol,145,57.7,1.0,toyota.csv,4591
+BMW,X2,2019,30700,Semi-Auto,14352,Petrol,150,34.0,2.0,bmw.csv,3059
+Ford,C-MAX,2016,9077,Automatic,22910,Diesel,20,64.2,1.5,ford.csv,9960
+Audi,A1,2012,6790,Manual,64446,Diesel,0,74.3,1.6,audi.csv,8177
+Toyota,Aygo,2017,7550,Semi-Auto,27866,Petrol,150,67.0,1.0,toyota.csv,4972
+Toyota,Yaris,2017,10995,Automatic,28300,Hybrid,0,86.0,1.5,toyota.csv,2338
+Skoda,Fabia,2015,9690,Automatic,13419,Petrol,20,60.1,1.2,skoda.csv,2861
+Ford,Focus,2018,13000,Manual,10834,Petrol,145,57.7,1.0,ford.csv,14932
+Skoda,Fabia,2019,11995,Manual,5500,Petrol,145,61.4,1.0,skoda.csv,3120
+Ford,Mondeo,2017,11800,Manual,40000,Petrol,145,48.7,1.5,ford.csv,13706
+Audi,A4,2019,27990,Automatic,5000,Petrol,145,40.9,2.0,audi.csv,4830
+Audi,Q5,2015,17250,Semi-Auto,56000,Diesel,205,47.1,2.0,audi.csv,2895
+Toyota,Yaris,2018,10985,Manual,11898,Petrol,145,58.9,1.5,toyota.csv,2561
+Skoda,Fabia,2019,13595,Manual,3223,Petrol,145,61.4,1.0,skoda.csv,1284
+Toyota,Avensis,2013,6625,Manual,51504,Diesel,30,62.8,2.0,toyota.csv,6410
+Toyota,Yaris,2017,8950,Manual,18596,Petrol,30,58.0,1.3,toyota.csv,2628
+BMW,4 Series,2019,29000,Semi-Auto,2741,Diesel,145,60.1,2.0,bmw.csv,6085
+Ford,Fiesta,2008,1799,Manual,103000,Petrol,150,47.1,1.2,ford.csv,17348
+BMW,6 Series,2019,39146,Automatic,35,Petrol,145,29.1,3.0,bmw.csv,6395
+Audi,A4,2019,24500,Manual,5000,Petrol,145,40.4,2.0,audi.csv,4124
+Audi,A4,2016,20995,Semi-Auto,23700,Diesel,30,61.4,2.0,audi.csv,10659
+Skoda,Yeti Outdoor,2017,12849,Semi-Auto,33184,Petrol,145,51.4,1.2,skoda.csv,4508
+Toyota,RAV4,2016,21192,Automatic,24281,Hybrid,20,55.4,2.5,toyota.csv,557
+Audi,Q5,2017,33990,Semi-Auto,42643,Diesel,235,42.2,3.0,audi.csv,4976
+Skoda,Scala,2019,16995,Manual,6500,Petrol,150,49.6,1.0,skoda.csv,3147
+Audi,A3,2020,34990,Semi-Auto,6000,Petrol,145,34.5,2.0,audi.csv,5061
+Toyota,Aygo,2017,8495,Manual,14751,Petrol,145,68.9,1.0,toyota.csv,3801
+BMW,4 Series,2016,24980,Manual,10,Petrol,160,46.3,2.0,bmw.csv,2699
+BMW,8 Series,2019,59990,Semi-Auto,5441,Diesel,145,40.4,3.0,bmw.csv,4963
+Ford,Focus,2017,11250,Manual,6746,Petrol,20,60.1,1.0,ford.csv,15024
+Audi,TT,2018,22950,Manual,14755,Diesel,150,60.1,2.0,audi.csv,8615
+Audi,Q3,2015,15488,Manual,34985,Diesel,160,51.4,2.0,audi.csv,2562
+BMW,4 Series,2019,23480,Semi-Auto,7107,Petrol,150,48.7,2.0,bmw.csv,3205
+Ford,B-MAX,2015,7698,Manual,9708,Diesel,20,70.6,1.6,ford.csv,456
+BMW,X2,2019,32000,Semi-Auto,10,Petrol,145,34.0,2.0,bmw.csv,349
+Ford,EcoSport,2019,17448,Manual,3260,Petrol,145,51.4,1.0,ford.csv,9517
+Skoda,Citigo,2016,5999,Manual,21747,Petrol,20,62.8,1.0,skoda.csv,6267
+Toyota,Yaris,2018,10995,Manual,8052,Petrol,150,58.9,1.5,toyota.csv,2380
+Skoda,Citigo,2017,6995,Automatic,62051,Petrol,20,64.2,1.0,skoda.csv,2810
+Skoda,Citigo,2016,5995,Manual,13500,Petrol,20,62.8,1.0,skoda.csv,4035
+Skoda,Octavia,2018,16995,Semi-Auto,33085,Petrol,145,42.8,2.0,skoda.csv,2961
+Audi,A4,2017,18762,Semi-Auto,15440,Petrol,30,55.4,2.0,audi.csv,2797
+Toyota,Aygo,2017,7195,Manual,28843,Petrol,150,69.0,1.0,toyota.csv,4260
+Ford,Fiesta,2018,10291,Manual,9250,Petrol,150,65.7,1.0,ford.csv,3372
+Toyota,Aygo,2019,9990,Manual,5193,Petrol,145,57.7,1.0,toyota.csv,4608
+Toyota,Yaris,2019,11984,Automatic,22000,Petrol,145,47.9,1.5,toyota.csv,2202
+Toyota,Aygo,2017,7462,Manual,12765,Petrol,145,69.0,1.0,toyota.csv,4790
+Skoda,Karoq,2019,22995,Automatic,5938,Petrol,150,50.4,1.5,skoda.csv,979
+BMW,M4,2017,34221,Semi-Auto,63660,Petrol,150,32.5,3.0,bmw.csv,4774
+Toyota,Yaris,2019,14290,Automatic,5896,Petrol,145,47.9,1.5,toyota.csv,1931
+Skoda,Kamiq,2020,19500,Manual,2000,Petrol,145,47.9,1.0,skoda.csv,4905
+Toyota,RAV4,2016,19490,Automatic,11544,Hybrid,20,57.6,2.5,toyota.csv,496
+Skoda,Superb,2019,18598,Manual,12709,Diesel,145,65.7,2.0,skoda.csv,1024
+Skoda,Citigo,2014,4299,Manual,34300,Petrol,20,62.8,1.0,skoda.csv,2200
+Toyota,Aygo,2017,6500,Manual,25978,Petrol,145,69.0,1.0,toyota.csv,3911
+Skoda,Yeti Outdoor,2017,13490,Manual,12476,Petrol,145,51.4,1.2,skoda.csv,4276
+Toyota,Aygo,2017,8274,Automatic,11812,Petrol,145,67.0,1.0,toyota.csv,5170
+BMW,M2,2019,48898,Semi-Auto,25,Petrol,145,29.1,3.0,bmw.csv,767
+Skoda,Octavia,2020,20990,Semi-Auto,2500,Diesel,145,51.4,1.6,skoda.csv,2440
+Ford,Fiesta,2018,11490,Manual,27344,Petrol,145,55.4,1.0,ford.csv,7185
+BMW,X3,2017,19500,Manual,30483,Diesel,160,52.3,2.0,bmw.csv,10347
+Skoda,Octavia,2017,13495,Semi-Auto,27188,Diesel,30,62.8,2.0,skoda.csv,1320
+Ford,Galaxy,2017,19200,Manual,40206,Diesel,125,56.5,2.0,ford.csv,9010
+Ford,Fiesta,2019,12500,Manual,25521,Petrol,145,55.4,1.0,ford.csv,21
+Audi,A5,2017,18189,Manual,40858,Diesel,20,68.9,2.0,audi.csv,8154
+Toyota,Auris,2011,4999,Automatic,150000,Petrol,0,70.6,1.8,toyota.csv,3475
+BMW,M4,2019,46950,Semi-Auto,4500,Petrol,150,32.5,3.0,bmw.csv,5429
+Skoda,Citigo,2018,7990,Manual,6181,Petrol,150,64.2,1.0,skoda.csv,2989
+Toyota,Aygo,2016,9475,Semi-Auto,4179,Petrol,0,67.0,1.0,toyota.csv,4908
+Toyota,Yaris,2017,12995,Automatic,19453,Hybrid,0,78.0,1.5,toyota.csv,2379
+BMW,3 Series,2015,10000,Manual,85515,Diesel,20,68.9,2.0,bmw.csv,1132
+Skoda,Kodiaq,2018,20490,Automatic,27000,Petrol,150,44.8,1.4,skoda.csv,6196
+Skoda,Fabia,2015,8999,Semi-Auto,31291,Petrol,20,60.1,1.2,skoda.csv,4732
+BMW,1 Series,2016,10999,Manual,24380,Petrol,125,53.3,1.5,bmw.csv,10740
+Toyota,Auris,2017,17150,Automatic,16309,Hybrid,135,78.5,1.8,toyota.csv,3586
+Toyota,RAV4,2017,21999,Automatic,19296,Hybrid,20,57.6,2.5,toyota.csv,584
+BMW,X6,2019,64652,Automatic,4331,Petrol,145,26.4,3.0,bmw.csv,6644
+Toyota,Avensis,2017,11645,Manual,22640,Diesel,20,67.3,1.6,toyota.csv,6357
+Ford,EcoSport,2018,13495,Manual,13221,Petrol,145,53.3,1.0,ford.csv,4222
+Skoda,Fabia,2015,8995,Automatic,31867,Petrol,20,60.1,1.2,skoda.csv,5521
+Toyota,RAV4,2016,23995,Automatic,16551,Hybrid,20,55.4,2.5,toyota.csv,514
+BMW,X1,2019,24725,Manual,20,Petrol,145,52.3,1.5,bmw.csv,4049
+BMW,2 Series,2019,21402,Manual,6000,Diesel,150,51.4,2.0,bmw.csv,1621
+Toyota,Auris,2013,9995,Automatic,38000,Hybrid,0,74.3,1.8,toyota.csv,3550
+Toyota,Yaris,2017,9495,Manual,31044,Petrol,150,58.9,1.5,toyota.csv,1956
+Toyota,Aygo,2019,12295,Manual,2500,Petrol,145,57.7,1.0,toyota.csv,4623
+BMW,3 Series,2011,3493,Manual,190000,Diesel,20,68.9,2.0,bmw.csv,8315
+BMW,X1,2016,18998,Semi-Auto,26098,Diesel,125,57.6,2.0,bmw.csv,1116
+BMW,X1,2017,23990,Semi-Auto,1061,Petrol,165,44.8,2.0,bmw.csv,5727
+BMW,1 Series,2016,9600,Manual,65435,Diesel,30,65.7,2.0,bmw.csv,10762
+Skoda,Octavia,2017,9400,Manual,22508,Petrol,20,62.8,1.0,skoda.csv,5337
+Skoda,Superb,2020,28991,Semi-Auto,3487,Diesel,150,47.1,2.0,skoda.csv,1635
+Ford,Fiesta,2017,9499,Manual,27891,Diesel,145,88.3,1.5,ford.csv,8315
+BMW,X2,2019,28000,Automatic,4773,Diesel,145,58.9,2.0,bmw.csv,8463
+Ford,Fiesta,2017,9995,Automatic,7497,Petrol,0,57.7,1.0,ford.csv,16134
+Toyota,Auris,2014,13298,Automatic,30827,Hybrid,0,70.6,1.8,toyota.csv,2985
+Skoda,Octavia,2017,11998,Semi-Auto,18182,Diesel,145,72.4,1.6,skoda.csv,356
+Skoda,Superb,2017,12495,Automatic,38629,Petrol,30,55.4,1.4,skoda.csv,2608
+Skoda,Octavia,2019,20567,Manual,415,Diesel,145,68.9,1.6,skoda.csv,1165
+Toyota,Auris,2017,14298,Automatic,43072,Hybrid,140,78.5,1.8,toyota.csv,3145
+Skoda,Fabia,2019,11950,Manual,5000,Petrol,145,51.4,1.0,skoda.csv,3645
+Skoda,Octavia,2018,13990,Semi-Auto,7005,Petrol,145,57.7,1.4,skoda.csv,4400
+Toyota,Aygo,2018,10000,Automatic,15295,Petrol,145,56.5,1.0,toyota.csv,5280
+Skoda,Citigo,2018,7690,Manual,17389,Petrol,145,64.2,1.0,skoda.csv,1236
+Ford,Ka+,2018,8995,Manual,6000,Petrol,145,47.9,1.2,ford.csv,9336
+Skoda,Kamiq,2019,17995,Semi-Auto,3160,Petrol,145,44.1,1.5,skoda.csv,3556
+Ford,Fiesta,2016,7250,Manual,28500,Petrol,0,65.7,1.0,ford.csv,13556
+Toyota,Auris,2017,12798,Automatic,38991,Hybrid,135,78.5,1.8,toyota.csv,3059
+Audi,Q5,2018,25991,Semi-Auto,26485,Diesel,145,55.4,2.0,audi.csv,3638
+BMW,4 Series,2017,20062,Semi-Auto,46674,Diesel,145,55.4,3.0,bmw.csv,4825
+Toyota,Yaris,2017,10995,Automatic,24100,Hybrid,0,86.0,1.5,toyota.csv,2040
+Audi,A6,2017,20990,Automatic,53596,Diesel,150,54.3,2.0,audi.csv,9367
+Ford,Kuga,2018,16499,Manual,10589,Diesel,145,54.3,1.5,ford.csv,11397
+Audi,A5,2019,24991,Manual,7961,Diesel,145,68.9,2.0,audi.csv,3483
+Ford,Grand C-MAX,2016,12195,Automatic,8000,Diesel,30,58.9,1.5,ford.csv,16685
+Audi,Q5,2019,35495,Semi-Auto,11000,Petrol,145,32.1,2.0,audi.csv,4370
+Toyota,Aygo,2009,3470,Manual,44000,Petrol,20,62.8,1.0,toyota.csv,5164
+Skoda,Octavia,2018,16775,Manual,28828,Diesel,145,56.5,2.0,skoda.csv,4623
+Skoda,Citigo,2016,6698,Manual,15118,Petrol,20,62.8,1.0,skoda.csv,351
+Skoda,Kamiq,2020,19990,Semi-Auto,1587,Petrol,150,45.6,1.0,skoda.csv,4474
+Skoda,Yeti Outdoor,2017,10990,Manual,56382,Diesel,30,62.8,2.0,skoda.csv,4449
+Toyota,C-HR,2018,20997,Automatic,31586,Hybrid,135,74.3,1.8,toyota.csv,5730
+Audi,Q3,2017,20500,Semi-Auto,18728,Diesel,150,50.4,2.0,audi.csv,4238
+Ford,Mondeo,2016,9970,Manual,54719,Diesel,0,78.5,1.5,ford.csv,4399
+BMW,X4,2016,26995,Semi-Auto,13005,Diesel,145,54.3,2.0,bmw.csv,7053
+Toyota,RAV4,2019,28795,Automatic,8639,Hybrid,140,51.1,2.5,toyota.csv,767
+Ford,C-MAX,2017,9150,Manual,29844,Diesel,20,68.9,1.5,ford.csv,3736
+Toyota,Corolla,2019,22050,Automatic,12000,Hybrid,135,72.4,2.0,toyota.csv,236
+Ford,Fiesta,2018,11600,Manual,4450,Petrol,150,65.7,1.0,ford.csv,7345
+Ford,EcoSport,2017,10000,Manual,15800,Petrol,145,52.3,1.0,ford.csv,12637
+Skoda,Superb,2019,20995,Semi-Auto,1720,Petrol,145,36.7,1.5,skoda.csv,4785
+BMW,4 Series,2019,25488,Automatic,5627,Petrol,145,45.6,2.0,bmw.csv,5509
+BMW,5 Series,2019,26350,Semi-Auto,3623,Diesel,145,65.7,2.0,bmw.csv,2213
+Toyota,RAV4,2020,36500,Automatic,1114,Hybrid,135,49.6,2.5,toyota.csv,634
+BMW,5 Series,2010,6980,Automatic,164500,Diesel,140,53.3,2.0,bmw.csv,10006
+Toyota,Yaris,2019,11491,Manual,1905,Petrol,145,49.6,1.0,toyota.csv,2284
+Skoda,Octavia,2017,11995,Manual,25000,Petrol,30,55.4,1.4,skoda.csv,1383
+BMW,5 Series,2017,22898,Semi-Auto,11303,Diesel,145,65.7,2.0,bmw.csv,1121
+Audi,Q3,2020,27690,Manual,3962,Diesel,145,42.8,2.0,audi.csv,2724
+Toyota,Aygo,2017,6790,Manual,10293,Petrol,145,69.0,1.0,toyota.csv,5396
+Toyota,Yaris,2019,11495,Manual,10540,Petrol,145,47.9,1.5,toyota.csv,1347
+Skoda,Fabia,2014,4995,Manual,59585,Petrol,125,54.3,1.2,skoda.csv,1912
+Toyota,Yaris,2015,9995,Automatic,15260,Petrol,30,58.0,1.3,toyota.csv,2897
+Toyota,Yaris,2005,2495,Manual,87263,Petrol,145,50.4,1.3,toyota.csv,2594
+Ford,Focus,2019,19075,Automatic,5671,Diesel,145,64.2,2.0,ford.csv,6288
+Toyota,Auris,2016,12199,Automatic,48913,Hybrid,0,78.5,1.8,toyota.csv,3528
+Toyota,Aygo,2017,8890,Semi-Auto,3876,Petrol,0,67.0,1.0,toyota.csv,4968
+Audi,A3,2017,13875,Manual,26709,Diesel,20,70.6,1.6,audi.csv,6705
+Skoda,Fabia,2017,8495,Manual,19400,Petrol,20,60.1,1.2,skoda.csv,2611
+Toyota,Yaris,2016,11284,Automatic,25683,Hybrid,0,78.0,1.5,toyota.csv,1702
+Ford,Focus,2017,9750,Manual,15354,Petrol,20,61.4,1.0,ford.csv,17437
+Ford,S-MAX,2014,10911,Automatic,40000,Diesel,300,39.8,2.2,ford.csv,13834
+Ford,Fiesta,2017,10000,Manual,21933,Petrol,145,62.8,1.0,ford.csv,13291
+Audi,Q3,2015,16990,Semi-Auto,42894,Diesel,160,51.4,2.0,audi.csv,7020
+Audi,A3,2019,30500,Semi-Auto,7157,Petrol,145,34.9,2.0,audi.csv,4988
+Toyota,Yaris,2018,12320,Automatic,18708,Hybrid,135,76.3,1.5,toyota.csv,2444
+Skoda,Superb,2020,26795,Automatic,3600,Hybrid,135,201.8,1.4,skoda.csv,6113
+BMW,X3,2019,38900,Semi-Auto,3302,Diesel,145,48.7,3.0,bmw.csv,940
+Audi,A3,2018,28995,Semi-Auto,7898,Petrol,150,44.1,2.0,audi.csv,7069
+Audi,A1,2017,13995,Manual,25552,Petrol,30,56.5,1.4,audi.csv,550
+Skoda,Octavia,2019,15990,Manual,19172,Petrol,145,52.3,1.5,skoda.csv,2855
+BMW,5 Series,2017,21390,Automatic,33543,Diesel,150,65.7,2.0,bmw.csv,10026
+Ford,Kuga,2017,14985,Automatic,17731,Diesel,145,54.3,2.0,ford.csv,2135
+Toyota,C-HR,2017,17399,Automatic,31216,Hybrid,0,74.3,1.8,toyota.csv,5858
+BMW,1 Series,2018,14980,Semi-Auto,22368,Petrol,145,55.5,1.5,bmw.csv,4018
+BMW,X3,2019,32950,Semi-Auto,4953,Petrol,145,30.4,2.0,bmw.csv,5602
+Ford,Fiesta,2013,5995,Manual,44080,Petrol,0,65.7,1.0,ford.csv,16797
+Toyota,Camry,2019,26491,Automatic,4416,Hybrid,135,52.3,2.5,toyota.csv,6720
+BMW,6 Series,2017,23990,Semi-Auto,25975,Diesel,160,51.4,3.0,bmw.csv,6205
+Ford,B-MAX,2017,9000,Semi-Auto,26806,Petrol,160,44.1,1.6,ford.csv,13125
+Ford,Focus,2017,11195,Semi-Auto,31648,Diesel,145,74.3,1.5,ford.csv,9937
+Audi,A7,2019,35845,Automatic,3000,Diesel,145,47.1,2.0,audi.csv,6111
+Audi,Q5,2016,22450,Semi-Auto,27266,Diesel,200,47.1,2.0,audi.csv,5710
+Ford,Focus,2016,10489,Manual,24121,Petrol,20,61.4,1.0,ford.csv,15383
+Toyota,Yaris,2017,9995,Manual,3800,Petrol,145,66.0,1.0,toyota.csv,1580
+Audi,A5,2018,33500,Automatic,9102,Diesel,145,51.4,3.0,audi.csv,726
+Skoda,Octavia,2018,17990,Semi-Auto,19775,Petrol,150,42.8,2.0,skoda.csv,4756
+Ford,Fiesta,2014,6700,Manual,47000,Petrol,0,65.7,1.0,ford.csv,2821
+Skoda,Fabia,2019,10207,Manual,12523,Petrol,150,57.7,1.0,skoda.csv,298
+Skoda,Fabia,2017,7498,Manual,26226,Petrol,145,64.2,1.0,skoda.csv,158
+Audi,Q5,2015,21950,Semi-Auto,27141,Diesel,200,47.1,2.0,audi.csv,5637
+Skoda,Karoq,2018,18990,Automatic,9298,Petrol,145,50.4,1.5,skoda.csv,611
+Audi,Q5,2019,35500,Semi-Auto,9415,Diesel,150,38.2,2.0,audi.csv,4861
+Audi,A1,2016,12996,Manual,15121,Petrol,30,56.5,1.4,audi.csv,1143
+Audi,TT,2017,17499,Manual,20153,Diesel,30,62.8,2.0,audi.csv,8069
+Ford,Fiesta,2019,14499,Manual,7000,Petrol,145,55.4,1.0,ford.csv,8276
+BMW,4 Series,2015,19898,Semi-Auto,21803,Diesel,165,49.6,3.0,bmw.csv,1091
+Audi,R8,2020,133900,Semi-Auto,333,Petrol,145,21.4,5.2,audi.csv,5461
+Toyota,Aygo,2017,9000,Manual,16500,Petrol,145,68.9,1.0,toyota.csv,4900
+BMW,5 Series,2019,30522,Semi-Auto,6371,Diesel,145,60.1,2.0,bmw.csv,6693
+Toyota,C-HR,2017,18995,Automatic,44500,Hybrid,0,74.3,1.8,toyota.csv,6072
+Audi,A3,2019,24450,Automatic,6500,Petrol,150,43.5,1.5,audi.csv,8656
+Skoda,Fabia,2019,12895,Manual,4432,Petrol,150,60.1,1.0,skoda.csv,6176
+BMW,3 Series,2020,53988,Automatic,5000,Petrol,145,34.9,3.0,bmw.csv,9121
+Toyota,Aygo,2018,8222,Manual,14716,Petrol,145,56.5,1.0,toyota.csv,4557
+Toyota,Auris,2017,16995,Automatic,23565,Hybrid,0,78.5,1.8,toyota.csv,3257
+Toyota,Corolla,2019,20990,Automatic,5000,Hybrid,135,85.6,1.8,toyota.csv,95
+BMW,4 Series,2018,21782,Semi-Auto,16701,Diesel,145,65.7,2.0,bmw.csv,6974
+Toyota,Supra,2019,47500,Semi-Auto,5,Petrol,145,34.5,3.0,toyota.csv,6704
+BMW,4 Series,2016,23480,Automatic,27214,Petrol,200,41.5,3.0,bmw.csv,3468
+Toyota,Yaris,2014,6230,Manual,44011,Petrol,125,52.3,1.3,toyota.csv,1901
+Ford,Ka+,2017,7500,Manual,10282,Petrol,30,57.7,1.2,ford.csv,939
+Ford,C-MAX,2015,10795,Manual,10500,Petrol,30,55.4,1.0,ford.csv,8746
+Skoda,Octavia,2019,22495,Automatic,12,Diesel,145,54.3,2.0,skoda.csv,2203
+Skoda,Citigo,2017,6595,Manual,25575,Petrol,0,67.3,1.0,skoda.csv,169
+Skoda,Octavia,2017,16480,Semi-Auto,26101,Petrol,145,42.8,2.0,skoda.csv,1075
+BMW,3 Series,2020,43995,Semi-Auto,2252,Petrol,145,34.9,3.0,bmw.csv,6801
+BMW,Z4,2016,17732,Semi-Auto,16761,Petrol,200,41.5,2.0,bmw.csv,6663
+Audi,A1,2017,13795,Semi-Auto,22104,Petrol,30,57.6,1.4,audi.csv,5688
+Ford,C-MAX,2016,8430,Manual,29145,Petrol,160,44.1,1.6,ford.csv,7883
+Toyota,Yaris,2018,10721,Manual,18946,Petrol,145,58.9,1.5,toyota.csv,2060
+Ford,Kuga,2016,14300,Manual,26248,Diesel,145,54.3,2.0,ford.csv,17549
+Toyota,Auris,2018,12995,Manual,19479,Petrol,145,52.3,1.2,toyota.csv,3297
+Ford,Fiesta,2017,11500,Automatic,6273,Petrol,0,57.7,1.0,ford.csv,17086
+Skoda,Citigo,2019,8999,Manual,5000,Petrol,150,67.3,1.0,skoda.csv,2334
+Toyota,C-HR,2019,23995,Automatic,10532,Hybrid,135,74.3,1.8,toyota.csv,5679
+Audi,Q5,2019,35490,Semi-Auto,6255,Petrol,145,32.1,2.0,audi.csv,6579
+Ford,Kuga,2018,15998,Automatic,7063,Petrol,150,31.0,1.5,ford.csv,2454
+BMW,4 Series,2016,14799,Manual,57876,Diesel,125,57.6,2.0,bmw.csv,9411
+Audi,A5,2015,15965,Manual,47820,Diesel,30,61.4,2.0,audi.csv,2520
+Skoda,Octavia,2019,17991,Automatic,2333,Diesel,145,54.3,2.0,skoda.csv,559
+Skoda,Octavia,2019,13299,Manual,16220,Diesel,145,68.9,1.6,skoda.csv,5056
+Ford,Focus,2015,7498,Manual,55312,Diesel,20,67.3,1.6,ford.csv,762
+Audi,A3,2019,22500,Semi-Auto,12088,Petrol,145,41.5,1.5,audi.csv,4990
+BMW,4 Series,2019,25000,Automatic,8016,Diesel,145,60.1,2.0,bmw.csv,7948
+Audi,A4,2016,13500,Manual,23212,Petrol,125,53.3,1.4,audi.csv,8792
+Toyota,Hilux,2018,14598,Manual,21381,Diesel,265,40.4,2.4,toyota.csv,6604
+Ford,Focus,2018,12699,Manual,21442,Petrol,145,57.7,1.0,ford.csv,10115
+Ford,Fiesta,2017,11750,Manual,23782,Petrol,145,47.9,1.6,ford.csv,16139
+Ford,Fiesta,2013,6498,Manual,41599,Petrol,0,65.7,1.0,ford.csv,254
+BMW,3 Series,2015,13980,Automatic,36816,Diesel,30,70.6,2.0,bmw.csv,8912
+Audi,A3,2013,11980,Semi-Auto,59386,Petrol,125,50.4,1.8,audi.csv,3553
+BMW,1 Series,2016,16998,Manual,24311,Petrol,300,35.3,3.0,bmw.csv,1257
+Skoda,Fabia,2014,5995,Manual,24175,Petrol,125,49.6,1.2,skoda.csv,3919
+Ford,Fiesta,2018,11999,Manual,14185,Petrol,150,65.7,1.0,ford.csv,12915
+BMW,3 Series,2016,13495,Automatic,74000,Diesel,30,64.2,2.0,bmw.csv,9232
+Toyota,C-HR,2018,22500,Automatic,15800,Hybrid,140,74.3,1.8,toyota.csv,5887
+BMW,2 Series,2016,12700,Automatic,48841,Petrol,145,46.3,2.0,bmw.csv,9529
+Audi,TT,2015,16990,Semi-Auto,46500,Petrol,160,44.1,2.0,audi.csv,7017
+BMW,3 Series,2014,14972,Semi-Auto,33287,Diesel,145,55.4,2.0,bmw.csv,1448
+Toyota,Aygo,2019,9290,Manual,19151,Petrol,150,57.7,1.0,toyota.csv,3957
+BMW,X1,2019,25890,Semi-Auto,5385,Petrol,145,35.3,2.0,bmw.csv,3554
+BMW,3 Series,2016,10000,Manual,90161,Diesel,30,67.3,2.0,bmw.csv,10466
+Audi,A1,2020,24990,Semi-Auto,883,Petrol,145,44.1,1.0,audi.csv,2960
+Skoda,Fabia,2012,3695,Manual,52393,Diesel,20,67.3,1.6,skoda.csv,6093
+Skoda,Fabia,2017,9650,Manual,24674,Petrol,145,64.2,1.0,skoda.csv,544
+Toyota,Yaris,2016,8982,Manual,33204,Petrol,30,55.0,1.3,toyota.csv,2067
+Skoda,Scala,2020,19990,Semi-Auto,1000,Petrol,145,47.1,1.0,skoda.csv,2802
+Ford,Galaxy,2017,20000,Manual,20888,Diesel,125,56.5,2.0,ford.csv,5969
+Skoda,Superb,2019,19995,Automatic,2175,Petrol,145,36.7,1.5,skoda.csv,719
+Ford,Mondeo,2015,6793,Manual,130000,Diesel,30,65.7,2.0,ford.csv,14508
+Skoda,Fabia,2017,8999,Manual,19300,Petrol,20,60.1,1.2,skoda.csv,2196
+BMW,4 Series,2019,27990,Semi-Auto,6051,Diesel,145,65.7,2.0,bmw.csv,4925
+Ford,Kuga,2017,13490,Manual,38121,Diesel,150,60.1,2.0,ford.csv,3243
+Skoda,Octavia,2017,16800,Automatic,36751,Diesel,145,57.7,2.0,skoda.csv,5390
+Ford,Fiesta,2017,9897,Manual,19201,Petrol,145,65.7,1.0,ford.csv,7628
+Toyota,Yaris,2018,11800,Manual,8736,Petrol,145,56.5,1.5,toyota.csv,2000
+Audi,A8,2018,35866,Semi-Auto,5538,Diesel,145,50.4,3.0,audi.csv,3079
+Toyota,Yaris,2018,9995,Manual,16300,Petrol,145,58.9,1.5,toyota.csv,1454
+Toyota,Yaris,2013,8880,Automatic,33618,Hybrid,0,80.7,1.5,toyota.csv,981
+Ford,Kuga,2018,13389,Automatic,37239,Diesel,145,58.9,1.5,ford.csv,13341
+Toyota,Corolla,2019,21495,Automatic,20657,Hybrid,140,85.6,1.8,toyota.csv,239
+Ford,Kuga,2015,11698,Manual,48523,Diesel,150,54.3,2.0,ford.csv,2467
+Audi,A3,2017,17100,Manual,29545,Diesel,145,65.7,2.0,audi.csv,41
+Ford,Mustang,2020,48000,Manual,50,Petrol,145,23.9,5.0,ford.csv,17868
+Ford,Fiesta,2016,9320,Manual,21186,Petrol,20,62.8,1.0,ford.csv,10546
+Skoda,Octavia,2019,21560,Semi-Auto,6473,Diesel,145,44.8,2.0,skoda.csv,1696
+Toyota,Aygo,2018,8895,Manual,12000,Petrol,145,56.5,1.0,toyota.csv,4271
+BMW,1 Series,2017,20500,Automatic,24029,Petrol,145,39.8,3.0,bmw.csv,35
+Audi,A1,2017,13990,Manual,15038,Petrol,145,55.4,1.4,audi.csv,4715
+BMW,1 Series,2017,19490,Manual,10,Petrol,125,53.3,1.5,bmw.csv,2703
+Ford,Fiesta,2014,7700,Semi-Auto,28882,Petrol,145,47.9,1.6,ford.csv,3948
+Audi,A6,2015,19780,Automatic,49373,Diesel,125,61.4,2.0,audi.csv,8486
+BMW,2 Series,2019,19500,Manual,1501,Petrol,145,42.8,1.5,bmw.csv,473
+Skoda,Octavia,2016,15495,Semi-Auto,38283,Diesel,125,56.5,2.0,skoda.csv,2147
+Audi,A1,2020,21000,Manual,3500,Petrol,145,49.6,1.0,audi.csv,4279
+BMW,1 Series,2019,31790,Semi-Auto,8211,Petrol,145,34.5,2.0,bmw.csv,1885
+Skoda,Fabia,2018,9995,Manual,10880,Petrol,145,64.2,1.0,skoda.csv,2274
+Ford,Fiesta,2018,11900,Manual,9003,Petrol,145,58.9,1.0,ford.csv,11881
+Ford,C-MAX,2016,9498,Manual,17231,Diesel,20,68.9,1.5,ford.csv,2053
+BMW,5 Series,2016,9000,Manual,93240,Diesel,30,65.7,2.0,bmw.csv,8925
+Toyota,C-HR,2019,22795,Automatic,9045,Hybrid,135,74.3,1.8,toyota.csv,5774
+BMW,5 Series,2014,13775,Semi-Auto,51716,Diesel,30,62.8,2.0,bmw.csv,2816
+Toyota,Yaris,2017,9599,Manual,19923,Petrol,30,55.0,1.3,toyota.csv,1837
+Audi,A3,2015,13800,Semi-Auto,61808,Diesel,125,57.6,2.0,audi.csv,311
+Toyota,Aygo,2019,9490,Manual,1614,Petrol,145,56.5,1.0,toyota.csv,4121
+Skoda,Yeti Outdoor,2017,12999,Semi-Auto,27769,Petrol,150,51.4,1.2,skoda.csv,4510
+Audi,A4,2013,11800,Manual,50037,Diesel,125,57.6,2.0,audi.csv,10255
+BMW,4 Series,2019,25900,Semi-Auto,12202,Petrol,145,48.7,2.0,bmw.csv,2432
+Audi,A3,2016,9500,Manual,117740,Petrol,30,57.6,1.4,audi.csv,8562
+Ford,Fiesta,2017,9500,Manual,26081,Petrol,145,62.8,1.0,ford.csv,4978
+BMW,3 Series,2016,11298,Manual,64308,Diesel,20,68.9,2.0,bmw.csv,547
+BMW,X5,2016,28488,Automatic,49880,Diesel,200,47.1,3.0,bmw.csv,9237
+Ford,Puma,2020,21495,Manual,10,Petrol,145,50.4,1.0,ford.csv,4608
+Audi,A4,2016,15695,Semi-Auto,39073,Diesel,30,64.2,3.0,audi.csv,3606
+Toyota,Auris,2017,14995,Automatic,44000,Hybrid,0,78.5,1.8,toyota.csv,3360
+Audi,A3,2015,8499,Manual,56104,Diesel,0,74.3,1.6,audi.csv,9038
+Toyota,C-HR,2019,22991,Automatic,14408,Hybrid,135,74.3,1.8,toyota.csv,6029
+Audi,A3,2019,22992,Automatic,14537,Petrol,145,41.5,1.5,audi.csv,3453
+Audi,A6,2017,20650,Semi-Auto,21496,Diesel,150,61.4,2.0,audi.csv,7073
+BMW,X4,2017,22795,Automatic,40666,Diesel,145,54.3,2.0,bmw.csv,7475
+Skoda,Citigo,2016,6650,Manual,24602,Petrol,0,67.3,1.0,skoda.csv,3046
+Ford,Fiesta,2016,7691,Manual,22822,Petrol,125,54.3,1.2,ford.csv,3258
+Audi,Q7,2019,51990,Semi-Auto,3988,Diesel,145,32.8,3.0,audi.csv,5024
